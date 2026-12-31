@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MolecuFlow — Global Molecule Intelligence (n8n + OpenAI Demo)</title>
+  <meta name="description" content="Kefoli-inspired Molecules catalog powered by 5 free international chemical databases, n8n automation workflow, and OpenAI enrichment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Top Sticky Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#molecules" class="brand" data-nav="molecules">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <polygon points="18,3 31,10.5 31,25.5 18,33 5,25.5 5,10.5" stroke="currentColor" stroke-width="2.2" fill="rgba(11,122,108,0.10)"/>
+            <polygon points="18,9.5 25.5,13.8 25.5,22.2 18,26.5 10.5,22.2 10.5,13.8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2.5 2"/>
+            <circle cx="18" cy="3" r="2.6" fill="currentColor"/>
+            <circle cx="31" cy="10.5" r="2.4" fill="#0284C7"/>
+            <circle cx="31" cy="25.5" r="2.4" fill="currentColor"/>
+            <circle cx="18" cy="33" r="2.4" fill="#0284C7"/>
+            <circle cx="5" cy="25.5" r="2.4" fill="currentColor"/>
+            <circle cx="5" cy="10.5" r="2.4" fill="#0284C7"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>MolecuFlow</strong>
+          <small>Molecules · n8n · OpenAI</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <button class="nav-btn active" data-tab="molecules">Molecules</button>
+        <button class="nav-btn" data-tab="pipeline">n8n Workflow</button>
+        <button class="nav-btn" data-tab="sources">5 Free APIs</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="engine-pill" id="btnOpenSettings" title="Configure n8n Webhook or Free AI Provider">
+          <span class="status-dot" id="engineStatusDot"></span>
+          <span id="engineStatusText">PHP 5-API Bridge</span>
+          <svg class="icon-xs" viewBox="0 0 20 20" fill="none"><path d="M10 13a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="1.6"/><path d="M16.2 10a6.2 6.2 0 01-.1 1.1l1.6 1.2-1.5 2.6-1.9-.7a6 6 0 01-1.9 1.1l-.3 2H9l-.3-2a6 6 0 01-1.9-1.1l-1.9.7-1.5-2.6L5 11.1A6.2 6.2 0 015 8.9L3.4 7.7l1.5-2.6 1.9.7a6 6 0 011.9-1.1l.3-2h3l.3 2a6 6 0 011.9 1.1l1.9-.7 1.5 2.6-1.6 1.2c.1.4.1.7.1 1.1z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== TAB 1: MOLECULES CATALOG ===================== -->
+    <section id="tab-molecules" class="tab-panel active">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="pulse-dot"></span>
+              5 International Registries · n8n Automation · OpenAI Enrichment
+            </div>
+            <h1>Global Molecule Intelligence, <span>Automated.</span></h1>
+            <p class="hero-subtitle">
+              Search any pharmaceutical molecule or bioactive compound. Our pipeline pulls live chemical formulas, structures, regulatory labels, clinical trials, and literature from <strong>5 free international APIs</strong>, passes them through <strong>n8n</strong>, and enriches them with <strong>OpenAI</strong>.
+            </p>
+
+            <!-- Live Search -->
+            <form id="searchForm" class="search-bar" autocomplete="off">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search any molecule (e.g., Sildenafil, Dexamethasone, Curcumin, Omeprazole)..."
+                aria-label="Search molecule name"
+              />
+              <button type="submit" class="btn btn-primary" id="searchBtn">
+                <span class="btn-label">Run Pipeline</span>
+                <span class="btn-spinner" hidden></span>
+              </button>
+            </form>
+
+            <div class="quick-chips">
+              <span class="quick-label">Try live:</span>
+              <button type="button" class="chip" data-query="Aspirin">Aspirin</button>
+              <button type="button" class="chip" data-query="Metformin">Metformin</button>
+              <button type="button" class="chip" data-query="Ibuprofen">Ibuprofen</button>
+              <button type="button" class="chip" data-query="Atorvastatin">Atorvastatin</button>
+              <button type="button" class="chip" data-query="Dexamethasone">Dexamethasone</button>
+              <button type="button" class="chip" data-query="Kaempferol">Kaempferol</button>
+              <button type="button" class="chip" data-query="Sildenafil">Sildenafil</button>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Live pipeline summary">
+            <div class="hc-title">Active Data Pipeline</div>
+            <ol class="hc-steps">
+              <li>
+                <span class="hc-num">1</span>
+                <div><strong>5 Global APIs (Free)</strong><small>PubChem · ChEMBL · openFDA · ClinicalTrials · Europe PMC</small></div>
+              </li>
+              <li>
+                <span class="hc-num">2</span>
+                <div><strong>n8n Parallel Automation</strong><small>Webhook trigger → 5 HTTP nodes → Merge &amp; Normalize</small></div>
+              </li>
+              <li>
+                <span class="hc-num">3</span>
+                <div><strong>OpenAI / Free LLM Layer</strong><small>Summary, MoA, safety notes &amp; buyer-friendly briefing</small></div>
+              </li>
+            </ol>
+            <div class="hc-footer">
+              <span>API Cost: <strong>$0 / Free Demo</strong></span>
+              <button class="text-link" data-tab-jump="pipeline">Get Workflow JSON →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-Source Ribbon -->
+      <div class="source-ribbon">
+        <div class="container ribbon-inner">
+          <div class="ribbon-item"><span class="ribbon-flag">US</span><strong>PubChem</strong><small>Structure &amp; Formula</small></div>
+          <div class="ribbon-item"><span class="ribbon-flag eu">EU</span><strong>ChEMBL</strong><small>Bioactivity &amp; Phase</small></div>
+          <div class="ribbon-item"><span class="ribbon-flag">US</span><strong>openFDA</strong><small>Labels &amp; Safety</small></div>
+          <div class="ribbon-item"><span class="ribbon-flag">US</span><strong>ClinicalTrials.gov</strong><small>Global Studies</small></div>
+          <div class="ribbon-item"><span class="ribbon-flag eu">EU</span><strong>Europe PMC</strong><small>Cited Research</small></div>
+        </div>
+      </div>
+
+      <!-- Catalog Controls & Grid -->
+      <section class="container catalog-section">
+        <div class="catalog-header">
+          <div>
+            <h2>Featured Molecules Catalog</h2>
+            <p class="section-sub">Click any molecule to inspect live data from all 5 international sources + AI-synthesized summary &amp; automation trace.</p>
+          </div>
+          <div class="catalog-controls">
+            <div class="filter-group" role="tablist" aria-label="Filter molecules">
+              <button class="filter-pill active" data-filter="all">All</button>
+              <button class="filter-pill" data-filter="approved">Approved (Phase 4)</button>
+              <button class="filter-pill" data-filter="bioactive">Natural / Research</button>
+              <button class="filter-pill" data-filter="ro5">Lipinski Compliant</button>
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="Sort molecules">
+              <option value="featured">Sort: Featured</option>
+              <option value="name">Name (A → Z)</option>
+              <option value="mw_asc">Mol. Weight (Low → High)</option>
+              <option value="trials_desc">Clinical Trials (High → Low)</option>
+            </select>
+            <button type="button" class="btn btn-outline sync-btn" id="btnSyncAll" title="Run api/sync.php to refresh all featured molecules into data/molecules-synced.json">
+              <span class="btn-label">↻ Sync All</span>
+              <span class="btn-spinner sync-spinner" hidden></span>
+            </button>
+          </div>
+        </div>
+
+        <div id="syncMetaBar" class="sync-meta" hidden></div>
+        <div id="statusBanner" class="status-banner" hidden></div>
+
+        <div id="moleculeGrid" class="molecule-grid" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <!-- ===================== TAB 2: N8N WORKFLOW & SETUP ===================== -->
+    <section id="tab-pipeline" class="tab-panel">
+      <div class="container page-section">
+        <div class="section-heading">
+          <div class="eyebrow">Automation Blueprint · Ready to Import</div>
+          <h2>n8n Workflow Architecture</h2>
+          <p class="section-sub">
+            Import our ready-made workflow JSON directly into self-hosted n8n (Docker free plan). It runs all 5 international chemical APIs in parallel, merges results, calls OpenAI (or any free LLM), and returns structured JSON to this frontend.
+          </p>
+        </div>
+
+        <!-- Visual Flow Diagram -->
+        <div class="flow-card">
+          <div class="flow-track">
+            <div class="flow-node node-trigger">
+              <span class="node-tag">TRIGGER</span>
+              <strong>Webhook</strong>
+              <small>POST /molecule-lookup</small>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node node-prep">
+              <span class="node-tag">CODE</span>
+              <strong>Prepare Query</strong>
+              <small>Encode name &amp; config</small>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-stack">
+              <div class="flow-mini"><span>1</span> PubChem (USA)</div>
+              <div class="flow-mini"><span>2</span> ChEMBL (EU)</div>
+              <div class="flow-mini"><span>3</span> openFDA (USA)</div>
+              <div class="flow-mini"><span>4</span> ClinicalTrials (USA)</div>
+              <div class="flow-mini"><span>5</span> Europe PMC (EU)</div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node node-merge">
+              <span class="node-tag">MERGE + CODE</span>
+              <strong>Normalize</strong>
+              <small>Unify 5 API schemas</small>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node node-ai">
+              <span class="node-tag">AI NODE</span>
+              <strong>OpenAI / Free LLM</strong>
+              <small>Summary + fallback</small>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node node-respond">
+              <span class="node-tag">RESPONSE</span>
+              <strong>JSON Output</strong>
+              <small>CORS enabled</small>
+            </div>
+          </div>
+          <div class="flow-actions">
+            <a class="btn btn-primary" href="n8n/workflows/molecule-pipeline.json" download="molecule-pipeline.json">
+              Download Main Workflow JSON (Free Fallback Included)
+            </a>
+            <a class="btn btn-outline" href="n8n/workflows/molecule-pipeline-native-openai.json" download="molecule-pipeline-native-openai.json">
+              Download Native OpenAI Node Variant
+            </a>
+          </div>
+        </div>
+
+        <!-- 3-Step Setup -->
+        <div class="setup-grid">
+          <div class="setup-card">
+            <span class="step-badge">Step 1</span>
+            <h3>Start n8n locally (Free)</h3>
+            <p>Run Docker Compose from the project root to launch n8n on port <code>5678</code>:</p>
+            <div class="code-box">
+              <code>docker compose up -d</code>
+              <button class="copy-mini" data-copy="docker compose up -d">Copy</button>
+            </div>
+            <p class="muted-note">Then open <strong>http://localhost:5678</strong> and create your free local owner account.</p>
+          </div>
+
+          <div class="setup-card">
+            <span class="step-badge">Step 2</span>
+            <h3>Import &amp; Activate Workflow</h3>
+            <p>In n8n, go to <strong>Workflows → Add Workflow → Menu (⋮) → Import from File</strong>, select:</p>
+            <div class="code-box">
+              <code>n8n/workflows/molecule-pipeline.json</code>
+              <button class="copy-mini" data-copy="n8n/workflows/molecule-pipeline.json">Copy</button>
+            </div>
+            <p class="muted-note">Toggle <strong>Active</strong> ON in the top-right corner of n8n.</p>
+          </div>
+
+          <div class="setup-card">
+            <span class="step-badge">Step 3</span>
+            <h3>Connect Frontend to n8n</h3>
+            <p>Click the engine pill in the top-right bar, choose <strong>n8n Webhook Live</strong>, and paste:</p>
+            <div class="code-box">
+              <code>http://localhost:5678/webhook/molecule-lookup</code>
+              <button class="copy-mini" data-copy="http://localhost:5678/webhook/molecule-lookup">Copy</button>
+            </div>
+            <p class="muted-note">Every search now runs visually through your n8n execution history!</p>
+          </div>
+        </div>
+
+        <!-- Test curl -->
+        <div class="card-block">
+          <div class="card-block-head">
+            <h3>Quick Webhook Test Command</h3>
+            <button class="copy-mini" data-copy='curl -X POST http://localhost:5678/webhook/molecule-lookup -H "Content-Type: application/json" -d "{\"name\":\"aspirin\"}"'>Copy cURL</button>
+          </div>
+          <pre class="pre-code"><code>curl -X POST http://localhost:5678/webhook/molecule-lookup \
+  -H "Content-Type: application/json" \
+  -d '{"name":"aspirin"}'</code></pre>
+        </div>
+
+        <!-- Batch Sync Endpoint -->
+        <div class="card-block">
+          <div class="card-block-head">
+            <h3>Scheduled Data Sync (<code>api/sync.php</code>)</h3>
+            <button class="copy-mini" data-copy="php api/sync.php">Copy CLI</button>
+          </div>
+          <p class="section-sub" style="margin:0 0 0.75rem;">
+            Sync all 8 featured molecules from the 5 free APIs (or your active n8n webhook) into <code>data/molecules-synced.json</code>. Call it from CLI cron, Windows Task Scheduler, or an n8n <strong>Schedule Trigger → HTTP Request</strong> node.
+          </p>
+          <pre class="pre-code"><code># CLI (sync all 8 featured molecules via PHP 5-API bridge)
+php api/sync.php
+
+# CLI (sync specific molecules through your active n8n webhook)
+php api/sync.php --engine=n8n --molecules=aspirin,metformin,sildenafil
+
+# HTTP endpoint (for n8n Schedule Trigger or browser Sync All button)
+GET http://localhost/n8n-Demo-Work/api/sync.php</code></pre>
+        </div>
+
+        <!-- Free AI Providers Comparison -->
+        <div class="card-block">
+          <div class="card-block-head">
+            <h3>Free OpenAI-Compatible Options (No Paid Plan Required)</h3>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Provider</th>
+                  <th>Cost</th>
+                  <th>OpenAI-Compatible Endpoint</th>
+                  <th>Recommended Model</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Built-in Synthesizer</strong></td>
+                  <td><span class="badge badge-green">$0 · No Key</span></td>
+                  <td>Runs inside n8n &amp; PHP automatically</td>
+                  <td><code>rule-based-v1</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Google Gemini Free Tier</strong></td>
+                  <td><span class="badge badge-green">Free Quota</span></td>
+                  <td><code>generativelanguage.googleapis.com/v1beta/openai/chat/completions</code></td>
+                  <td><code>gemini-2.0-flash</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Groq Free Tier</strong></td>
+                  <td><span class="badge badge-green">Free Quota</span></td>
+                  <td><code>api.groq.com/openai/v1/chat/completions</code></td>
+                  <td><code>llama-3.3-70b-versatile</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Local Ollama</strong></td>
+                  <td><span class="badge badge-green">100% Free Local</span></td>
+                  <td><code>http://localhost:11434/v1/chat/completions</code></td>
+                  <td><code>llama3.2</code></td>
+                </tr>
+                <tr>
+                  <td><strong>OpenAI API</strong></td>
+                  <td><span class="badge badge-blue">Usage Credits</span></td>
+                  <td><code>api.openai.com/v1/chat/completions</code></td>
+                  <td><code>gpt-4o-mini</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 3: 5 FREE INTERNATIONAL APIS ===================== -->
+    <section id="tab-sources" class="tab-panel">
+      <div class="container page-section">
+        <div class="section-heading">
+          <div class="eyebrow">100% Free &amp; Open · Zero Paid Keys</div>
+          <h2>5 International Scientific Data Sources</h2>
+          <p class="section-sub">
+            Just like the Kefoli molecules reference architecture, every molecule profile aggregates verified records from 5 international government &amp; institutional APIs simultaneously.
+          </p>
+        </div>
+
+        <div class="apis-grid">
+          <article class="api-card">
+            <div class="api-card-top">
+              <span class="api-badge us">USA · NCBI / NIH</span>
+              <span class="badge badge-green">No Key Required</span>
+            </div>
+            <h3>1. PubChem PUG REST API</h3>
+            <p>World's largest open chemistry database. Supplies chemical formula, molecular weight, IUPAC name, Canonical SMILES, InChIKey, XLogP, TPSA, H-bond donors/acceptors, and crisp 2D PNG structure images.</p>
+            <div class="api-endpoint">pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{name}/property/.../JSON</div>
+            <a href="https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aspirin/property/MolecularFormula,MolecularWeight,IUPACName/JSON" target="_blank" rel="noopener" class="text-link">Open Live Sample JSON ↗</a>
+          </article>
+
+          <article class="api-card">
+            <div class="api-card-top">
+              <span class="api-badge eu">Europe · EMBL-EBI</span>
+              <span class="badge badge-green">No Key Required</span>
+            </div>
+            <h3>2. ChEMBL REST API</h3>
+            <p>European Bioinformatics Institute database of bioactive drug-like molecules. Supplies ChEMBL ID, clinical development phase (0–4), first approval year, molecule type, Lipinski RO5 violations, QED score, and routes.</p>
+            <div class="api-endpoint">ebi.ac.uk/chembl/api/data/molecule/search.json?q={name}&amp;limit=1</div>
+            <a href="https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=aspirin&limit=1" target="_blank" rel="noopener" class="text-link">Open Live Sample JSON ↗</a>
+          </article>
+
+          <article class="api-card">
+            <div class="api-card-top">
+              <span class="api-badge us">USA · U.S. FDA</span>
+              <span class="badge badge-green">No Key Required</span>
+            </div>
+            <h3>3. openFDA Drug Label API</h3>
+            <p>Official U.S. FDA Structured Product Labeling registry. Provides brand names, manufacturers, administration routes, pharmacological classes (EPC), approved indications, and boxed/safety warnings.</p>
+            <div class="api-endpoint">api.fda.gov/drug/label.json?search=openfda.generic_name:"{name}"&amp;limit=1</div>
+            <a href="https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22aspirin%22&limit=1" target="_blank" rel="noopener" class="text-link">Open Live Sample JSON ↗</a>
+          </article>
+
+          <article class="api-card">
+            <div class="api-card-top">
+              <span class="api-badge us">USA · NLM / NIH</span>
+              <span class="badge badge-green">No Key Required</span>
+            </div>
+            <h3>4. ClinicalTrials.gov API v2</h3>
+            <p>Global registry of publicly and privately funded clinical studies. Supplies total trial count, NCT identifiers, active recruitment statuses, study phases, targeted medical conditions, and direct study links.</p>
+            <div class="api-endpoint">clinicaltrials.gov/api/v2/studies?query.intr={name}&amp;pageSize=4</div>
+            <a href="https://clinicaltrials.gov/api/v2/studies?query.intr=aspirin&pageSize=2&countTotal=true" target="_blank" rel="noopener" class="text-link">Open Live Sample JSON ↗</a>
+          </article>
+
+          <article class="api-card">
+            <div class="api-card-top">
+              <span class="api-badge eu">Europe · EMBL-EBI</span>
+              <span class="badge badge-green">No Key Required</span>
+            </div>
+            <h3>5. Europe PMC Literature API</h3>
+            <p>Open life-sciences literature hub indexing PubMed, PMC, and preprints. Supplies total paper hits, most-cited peer-reviewed articles, journals, authors, publication years, citation counts, and article links.</p>
+            <div class="api-endpoint">ebi.ac.uk/europepmc/webservices/rest/search?query={name}&amp;format=json</div>
+            <a href="https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=aspirin&format=json&pageSize=2&sort=CITED%20desc" target="_blank" rel="noopener" class="text-link">Open Live Sample JSON ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>MolecuFlow</strong> · Free n8n + OpenAI Molecule Automation Demo
+        <span class="footer-sep">·</span>
+        <span>Built as a Kefoli-style Molecules page reference. For educational/demo purposes only; not medical advice.</span>
+      </div>
+      <div class="footer-links">
+        <button class="text-link" data-tab-jump="pipeline">n8n Setup</button>
+        <button class="text-link" data-tab-jump="sources">5 Free APIs</button>
+        <button class="text-link" id="btnFooterSettings">Engine Settings</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MOLECULE DETAIL MODAL ===================== -->
+  <div id="detailModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-dialog modal-xl">
+      <button class="modal-close" id="closeDetailModal" aria-label="Close molecule details">✕</button>
+      <div id="detailBody" class="detail-body"></div>
+    </div>
+  </div>
+
+  <!-- ===================== ENGINE / AI SETTINGS MODAL ===================== -->
+  <div id="settingsModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-dialog modal-md">
+      <button class="modal-close" id="closeSettingsModal" aria-label="Close settings">✕</button>
+      <div class="settings-body">
+        <div class="eyebrow">Pipeline Configuration</div>
+        <h2 id="settingsTitle">Automation &amp; AI Settings</h2>
+        <p class="section-sub">Switch cleanly between the XAMPP PHP live bridge, your running n8n webhook, or offline demo mode. Keys stay only in your browser's localStorage.</p>
+
+        <form id="settingsForm" class="settings-form">
+          <div class="form-group">
+            <label class="field-label">Data Engine Mode</label>
+            <div class="radio-cards">
+              <label class="radio-card">
+                <input type="radio" name="engineMode" value="php" checked />
+                <div>
+                  <strong>PHP 5-API Bridge (Recommended)</strong>
+                  <small>Works immediately on XAMPP — fetches all 5 live international APIs in parallel with zero setup.</small>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="engineMode" value="n8n" />
+                <div>
+                  <strong>n8n Webhook Live</strong>
+                  <small>Routes every search through your active n8n workflow JSON (visual nodes &amp; execution logs).</small>
+                </div>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="engineMode" value="demo" />
+                <div>
+                  <strong>Offline Demo Snapshots</strong>
+                  <small>Instant curated molecules with zero network calls required.</small>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group" id="n8nUrlGroup">
+            <label class="field-label" for="n8nWebhookUrl">n8n Webhook URL</label>
+            <input type="url" id="n8nWebhookUrl" class="text-input" placeholder="http://localhost:5678/webhook/molecule-lookup" />
+          </div>
+
+          <hr class="divider" />
+
+          <div class="form-group">
+            <label class="field-label" for="aiPreset">AI Enrichment Provider (Optional)</label>
+            <select id="aiPreset" class="text-input">
+              <option value="none">Free Built-in Synthesizer (No API Key Needed)</option>
+              <option value="gemini">Google Gemini Free Tier (OpenAI-Compatible)</option>
+              <option value="groq">Groq Free Tier (Llama 3.3 70B)</option>
+              <option value="ollama">Local Ollama (100% Free &amp; Offline)</option>
+              <option value="openai">OpenAI (gpt-4o-mini)</option>
+            </select>
+          </div>
+
+          <div id="aiCustomFields" hidden>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="field-label" for="aiApiUrl">Chat Completions URL</label>
+                <input type="url" id="aiApiUrl" class="text-input" />
+              </div>
+              <div class="form-group">
+                <label class="field-label" for="aiModel">Model Name</label>
+                <input type="text" id="aiModel" class="text-input" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="aiApiKey">API Key <small class="muted">(optional for local Ollama; never saved on server)</small></label>
+              <input type="password" id="aiApiKey" class="text-input" placeholder="Enter your free or OpenAI key..." autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="settings-footer">
+            <button type="button" class="btn btn-outline" id="btnResetSettings">Reset Defaults</button>
+            <button type="submit" class="btn btn-primary">Save Settings</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="assets/js/demo-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
