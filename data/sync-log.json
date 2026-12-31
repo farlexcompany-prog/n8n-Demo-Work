@@ -1,0 +1,438 @@
+[
+    {
+        "synced_at": "2026-12-31T10:16:42+00:00",
+        "trigger": "cli",
+        "engine": "php-5api-bridge",
+        "requested": 8,
+        "succeeded": 8,
+        "failed": 0,
+        "duration_ms": 59396,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "Aspirin",
+                "formula": "C9H8O4",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 15697
+            },
+            {
+                "query": "metformin",
+                "name": "Metformin",
+                "formula": "C4H11N5",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 8070
+            },
+            {
+                "query": "ibuprofen",
+                "name": "Ibuprofen",
+                "formula": "C13H18O2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 1804
+            },
+            {
+                "query": "atorvastatin",
+                "name": "Atorvastatin",
+                "formula": "C33H35FN2O5",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 10563
+            },
+            {
+                "query": "amoxicillin",
+                "name": "Amoxicillin",
+                "formula": "C16H19N3O5S",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 1746
+            },
+            {
+                "query": "acetaminophen",
+                "name": "Acetaminophen",
+                "formula": "C8H9NO2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 10631
+            },
+            {
+                "query": "caffeine",
+                "name": "Caffeine",
+                "formula": "C8H10N4O2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 6941
+            },
+            {
+                "query": "kaempferol",
+                "name": "Kaempferol",
+                "formula": "C15H10O6",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 1476
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:15:10+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 713,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 4
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:14:40+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 721,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 4
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 3 ms: Could not connect to server",
+                "latency_ms": 4
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:13:41+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 725,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 6 ms: Could not connect to server",
+                "latency_ms": 16
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:10:37+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 721,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 4
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:10:10+00:00",
+        "trigger": "cli",
+        "engine": "php-5api-bridge",
+        "requested": 2,
+        "succeeded": 2,
+        "failed": 0,
+        "duration_ms": 12445,
+        "results": [
+            {
+                "query": "amoxicillin",
+                "name": "Amoxicillin",
+                "formula": "C16H19N3O5S",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 4821
+            },
+            {
+                "query": "acetaminophen",
+                "name": "Acetaminophen",
+                "formula": "C8H9NO2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 7271
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T10:09:10+00:00",
+        "trigger": "cli",
+        "engine": "php-5api-bridge",
+        "requested": 8,
+        "succeeded": 8,
+        "failed": 0,
+        "duration_ms": 63543,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "Aspirin",
+                "formula": "C9H8O4",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 3319
+            },
+            {
+                "query": "metformin",
+                "name": "Metformin",
+                "formula": "C4H11N5",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 5449
+            },
+            {
+                "query": "ibuprofen",
+                "name": "Ibuprofen",
+                "formula": "C13H18O2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 5592
+            },
+            {
+                "query": "atorvastatin",
+                "name": "Atorvastatin",
+                "formula": "C33H35FN2O5",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 11917
+            },
+            {
+                "query": "amoxicillin",
+                "name": "Amoxicillin",
+                "formula": "C16H19N3O5S",
+                "status": "ok",
+                "active_sources": 4,
+                "latency_ms": 14029
+            },
+            {
+                "query": "acetaminophen",
+                "name": "Acetaminophen Glucuronide",
+                "formula": "C8H9NO2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 6215
+            },
+            {
+                "query": "caffeine",
+                "name": "Caffeine",
+                "formula": "C8H10N4O2",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 5170
+            },
+            {
+                "query": "kaempferol",
+                "name": "Kaempferol",
+                "formula": "C15H10O6",
+                "status": "ok",
+                "active_sources": 5,
+                "latency_ms": 9407
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T09:56:27+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 696,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 5
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 2
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T09:56:24+00:00",
+        "trigger": "cli",
+        "engine": "php-5api-bridge",
+        "requested": 8,
+        "succeeded": 0,
+        "failed": 8,
+        "duration_ms": 9020,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 804
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 809
+            },
+            {
+                "query": "ibuprofen",
+                "name": "ibuprofen",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 841
+            },
+            {
+                "query": "atorvastatin",
+                "name": "atorvastatin",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 810
+            },
+            {
+                "query": "amoxicillin",
+                "name": "amoxicillin",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 824
+            },
+            {
+                "query": "acetaminophen",
+                "name": "acetaminophen",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 804
+            },
+            {
+                "query": "caffeine",
+                "name": "caffeine",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 849
+            },
+            {
+                "query": "kaempferol",
+                "name": "kaempferol",
+                "status": "error",
+                "error": "No matching chemical records found",
+                "latency_ms": 810
+            }
+        ]
+    },
+    {
+        "synced_at": "2026-12-31T09:56:12+00:00",
+        "trigger": "cli",
+        "engine": "n8n-webhook-live",
+        "requested": 3,
+        "succeeded": 0,
+        "failed": 3,
+        "duration_ms": 721,
+        "results": [
+            {
+                "query": "aspirin",
+                "name": "aspirin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 6
+            },
+            {
+                "query": "metformin",
+                "name": "metformin",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 2 ms: Could not connect to server",
+                "latency_ms": 3
+            },
+            {
+                "query": "sildenafil",
+                "name": "sildenafil",
+                "status": "error",
+                "error": "n8n connection error: Failed to connect to localhost:5678 after 1 ms: Could not connect to server",
+                "latency_ms": 3
+            }
+        ]
+    }
+]

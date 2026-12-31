@@ -1,0 +1,2234 @@
+{
+    "ok": true,
+    "synced_at": "2026-12-31T10:16:42+00:00",
+    "engine": "php-5api-bridge",
+    "total": 8,
+    "requested": 8,
+    "succeeded": 8,
+    "failed": 0,
+    "duration_ms": 59396,
+    "molecules": [
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "aspirin",
+                "name": "Aspirin",
+                "formula": "C9H8O4",
+                "molecular_weight": 180.16,
+                "iupac_name": "2-acetyloxybenzoic acid",
+                "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+                "inchi_key": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+                "cid": 2244,
+                "chembl_id": "CHEMBL25",
+                "max_phase": 4,
+                "first_approval": 1950,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2244/PNG?image_size=480x480",
+                "xlogp": 1.2,
+                "tpsa": 63.6,
+                "h_bond_donors": 1,
+                "h_bond_acceptors": 4,
+                "rotatable_bonds": 3,
+                "complexity": 212,
+                "ro5_violations": 0,
+                "qed_weighted": 0.55,
+                "aromatic_rings": 1
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Aspirin (C9H8O4) is classified as a approved drug (phase 4) with a molecular weight of 180.16 g/mol. First documented regulatory approval occurred in 1950. Global registry tracks 2,227 clinical trial(s), backed by 252,376 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Nonsteroidal Anti-inflammatory Drug [EPC], Platelet Aggregation Inhibitor [EPC]",
+                "mechanism_of_action": "Pharmacological class from openFDA: Nonsteroidal Anti-inflammatory Drug [EPC]; Platelet Aggregation Inhibitor [EPC].",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 63.6 Å² · XLogP: 1.2.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "Warnings Reye's syndrome : Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product. When using this product, if changes in behavior with nausea and vomiting occur, consult a doctor because these symptoms could be an early sign of Reye's syndrome, a rare but s…",
+                "plain_explanation": "In simple terms, Aspirin is a small molecule molecule tracked across 5 global research registries. Its formula is C9H8O4, and researchers continue studying it across 2,227 clinical entries and 252,376 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 2244,
+                    "formula": "C9H8O4",
+                    "molecular_weight": 180.16,
+                    "iupac_name": "2-acetyloxybenzoic acid",
+                    "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+                    "inchi_key": "BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+                    "xlogp": 1.2,
+                    "tpsa": 63.6,
+                    "h_bond_donors": 1,
+                    "h_bond_acceptors": 4,
+                    "rotatable_bonds": 3,
+                    "complexity": 212,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2244/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL25",
+                    "pref_name": "ASPIRIN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1950,
+                    "oral": true,
+                    "parenteral": false,
+                    "topical": false,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.55,
+                    "aromatic_rings": 1,
+                    "psa": 63.6,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL25/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "Low Dose Aspirin"
+                    ],
+                    "generic_names": [
+                        "ASPIRIN"
+                    ],
+                    "manufacturers": [
+                        "P & L Development, LLC"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [
+                        "Nonsteroidal Anti-inflammatory Drug [EPC]",
+                        "Platelet Aggregation Inhibitor [EPC]"
+                    ],
+                    "indications": "Uses for the temporary relief of minor aches and pains or as recommended by your doctor. Because of its delayed action, this product will not provide fast relief of headaches or other symptoms needing immediate relief. ask your doctor about other uses for safety coated 81 mg aspirin",
+                    "warnings": "Warnings Reye's syndrome : Children and teenagers who have or are recovering from chicken pox or flu-like symptoms should not use this product. When using this product, if changes in behavior with nausea and vomiting occur, consult a doctor because these symptoms could be an early sign of Reye's syndrome, a rare but s…",
+                    "application_number": "M013"
+                },
+                "clinicaltrials": {
+                    "total_count": 2227,
+                    "studies": [
+                        {
+                            "nct_id": "NCT05644210",
+                            "title": "Telitacicept Followed With Rituximab Therapy on APS Secondary to SLE",
+                            "status": "UNKNOWN",
+                            "phases": [],
+                            "conditions": [
+                                "Antiphospholipid Syndrome"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05644210"
+                        },
+                        {
+                            "nct_id": "NCT00536068",
+                            "title": "Platelet Inhibition by Aspirin, Acetaminophen and NSAID",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Hemostasis"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00536068"
+                        },
+                        {
+                            "nct_id": "NCT00402597",
+                            "title": "Rivaroxaban in Combination With Aspirin Alone or With Aspirin and a Thienopyridine in Patients With Acute Coronary Syndromes (The ATLAS ACS TIMI 46 Trial)",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE2"
+                            ],
+                            "conditions": [
+                                "Acute Coronary Syndrome"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00402597"
+                        },
+                        {
+                            "nct_id": "NCT00984113",
+                            "title": "Pharmacokinetics of Elinogrel in Healthy Volunteers and Patients With Mild, Moderate, and Severe Renal Impairment",
+                            "status": "TERMINATED",
+                            "phases": [
+                                "PHASE1"
+                            ],
+                            "conditions": [
+                                "Renal Impairment"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00984113"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 252376,
+                    "articles": [
+                        {
+                            "pmid": "9310563",
+                            "title": "Bias in meta-analysis detected by a simple, graphical test.",
+                            "journal": "BMJ",
+                            "year": "1997",
+                            "cited_by": 43777,
+                            "authors": "Egger M, Davey Smith G, Schneider M, Minder C.",
+                            "url": "https://europepmc.org/article/MED/9310563"
+                        },
+                        {
+                            "pmid": "18436948",
+                            "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations.",
+                            "journal": "BMJ",
+                            "year": "2008",
+                            "cited_by": 18918,
+                            "authors": "Guyatt GH, Oxman AD, Vist GE, Kunz R, Falck-Ytter Y, Alonso-Coello P, Schünemann HJ, GRADE Working Group.",
+                            "url": "https://europepmc.org/article/MED/18436948"
+                        },
+                        {
+                            "pmid": "27733354",
+                            "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions.",
+                            "journal": "BMJ",
+                            "year": "2016",
+                            "cited_by": 16645,
+                            "authors": "Sterne JA, Hernán MA, Reeves BC, Savović J, Berkman ND, Viswanathan M, Henry D, Altman DG, Ansari MT, Boutron I, Carpenter JR, Chan AW, Churchill R, Deeks JJ, Hróbjartsson A, Kirkham J, Jüni P, Loke YK, Pigott TD, Ramsay CR, Regidor D, Rothstein HR, Sandhu L, Santaguida PL, Schünemann HJ, Shea B, Shrier I, Tugwell P, Turner L, Valentine JC, Waddington H, Waters E, Wells GA, Whiting PF, Higgins JP.",
+                            "url": "https://europepmc.org/article/MED/27733354"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/aspirin/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 15583,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=aspirin&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 15583,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22aspirin%22+OR+openfda.brand_name%3A%22aspirin%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 15584,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=aspirin&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 15584,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=aspirin&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 15594,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'aspirin'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 15594
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:15:58+00:00",
+                "total_latency_ms": 15653,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:15:58+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "metformin",
+                "name": "Metformin",
+                "formula": "C4H11N5",
+                "molecular_weight": 129.16,
+                "iupac_name": "3-(diaminomethylidene)-1,1-dimethylguanidine",
+                "smiles": "CN(C)C(=N)N=C(N)N",
+                "inchi_key": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+                "cid": 4091,
+                "chembl_id": "CHEMBL1431",
+                "max_phase": 4,
+                "first_approval": 1995,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/4091/PNG?image_size=480x480",
+                "xlogp": -1.3,
+                "tpsa": 91.5,
+                "h_bond_donors": 3,
+                "h_bond_acceptors": 1,
+                "rotatable_bonds": 2,
+                "complexity": 132,
+                "ro5_violations": 0,
+                "qed_weighted": 0.25,
+                "aromatic_rings": 0
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Metformin (C4H11N5) is classified as a approved drug (phase 4) with a molecular weight of 129.16 g/mol. First documented regulatory approval occurred in 1995. Global registry tracks 3,168 clinical trial(s), backed by 140,739 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Dipeptidyl Peptidase 4 Inhibitor [EPC]",
+                "mechanism_of_action": "Pharmacological class from openFDA: Dipeptidyl Peptidase 4 Inhibitor [EPC].",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 91.5 Å² · XLogP: -1.3.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "WARNING: LACTIC ACIDOSIS WARNING: LACTIC ACIDOSIS See full prescribing information for complete boxed warning . Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. Symptoms included malaise, myalgias, respiratory distress, somnol…",
+                "plain_explanation": "In simple terms, Metformin is a small molecule molecule tracked across 5 global research registries. Its formula is C4H11N5, and researchers continue studying it across 3,168 clinical entries and 140,739 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 4091,
+                    "formula": "C4H11N5",
+                    "molecular_weight": 129.16,
+                    "iupac_name": "3-(diaminomethylidene)-1,1-dimethylguanidine",
+                    "smiles": "CN(C)C(=N)N=C(N)N",
+                    "inchi_key": "XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+                    "xlogp": -1.3,
+                    "tpsa": 91.5,
+                    "h_bond_donors": 3,
+                    "h_bond_acceptors": 1,
+                    "rotatable_bonds": 2,
+                    "complexity": 132,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/4091/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/4091"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL1431",
+                    "pref_name": "METFORMIN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1995,
+                    "oral": true,
+                    "parenteral": false,
+                    "topical": false,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.25,
+                    "aromatic_rings": 0,
+                    "psa": 88.99,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1431/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "ZITUVIMET"
+                    ],
+                    "generic_names": [
+                        "SITAGLIPTIN AND METFORMIN HYDROCHLORIDE"
+                    ],
+                    "manufacturers": [
+                        "Zydus Lifesciences Limited"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [
+                        "Dipeptidyl Peptidase 4 Inhibitor [EPC]"
+                    ],
+                    "indications": "1 INDICATIONS AND USAGE ZITUVIMET is a combination of sitagliptin, a dipeptidyl peptidase-4 (DPP-4) inhibitor, and metformin hydrochloride (HCl), a biguanide, indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: ZITUVIMET is not recommended in patients with type 1 diabetes mellitus. ( 1 ) ZI…",
+                    "warnings": "WARNING: LACTIC ACIDOSIS WARNING: LACTIC ACIDOSIS See full prescribing information for complete boxed warning . Postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension, and resistant bradyarrhythmias. Symptoms included malaise, myalgias, respiratory distress, somnol…",
+                    "application_number": "NDA216743"
+                },
+                "clinicaltrials": {
+                    "total_count": 3168,
+                    "studies": [
+                        {
+                            "nct_id": "NCT00934817",
+                            "title": "Dose Proportionality Study Comparing Amaryl-M 1/500 mg and Amaryl-M 2/500 mg",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE1"
+                            ],
+                            "conditions": [
+                                "Healthy"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00934817"
+                        },
+                        {
+                            "nct_id": "NCT05440591",
+                            "title": "Effects of Dapagliflozin and Metformin on Vascular Function in Newly-Diagnosed Treatment-Naive Type 2 Diabetes",
+                            "status": "UNKNOWN",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Diabetes"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05440591"
+                        },
+                        {
+                            "nct_id": "NCT00835991",
+                            "title": "Glyburide/Metformin 5 mg/500 mg Film-Coated Tablets, Fed",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE1"
+                            ],
+                            "conditions": [
+                                "Healthy"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00835991"
+                        },
+                        {
+                            "nct_id": "NCT05035082",
+                            "title": "A Research Study Comparing RYBELSUS® to Other Blood Sugar Lowering Tablets in People Living in America With Type 2 Diabetes (REALYSE)",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Diabetes Mellitus, Type 2"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05035082"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 140739,
+                    "articles": [
+                        {
+                            "pmid": "19460998",
+                            "title": "Understanding the Warburg effect: the metabolic requirements of cell proliferation.",
+                            "journal": "Science",
+                            "year": "2009",
+                            "cited_by": 13083,
+                            "authors": "Vander Heiden MG, Cantley LC, Thompson CB.",
+                            "url": "https://europepmc.org/article/MED/19460998"
+                        },
+                        {
+                            "pmid": "23746838",
+                            "title": "The hallmarks of aging.",
+                            "journal": "Cell",
+                            "year": "2013",
+                            "cited_by": 12614,
+                            "authors": "López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G.",
+                            "url": "https://europepmc.org/article/MED/23746838"
+                        },
+                        {
+                            "pmid": "11832527",
+                            "title": "Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin.",
+                            "journal": "N Engl J Med",
+                            "year": "2002",
+                            "cited_by": 12215,
+                            "authors": "Knowler WC, Barrett-Connor E, Fowler SE, Hamman RF, Lachin JM, Walker EA, Nathan DM, Diabetes Prevention Program Research Group.",
+                            "url": "https://europepmc.org/article/MED/11832527"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metformin/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 8053,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=metformin&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 8053,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22metformin%22+OR+openfda.brand_name%3A%22metformin%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 8053,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=metformin&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 8055,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=metformin&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 8056,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'metformin'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 8056
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:07+00:00",
+                "total_latency_ms": 8066,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:07+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "ibuprofen",
+                "name": "Ibuprofen",
+                "formula": "C13H18O2",
+                "molecular_weight": 206.28,
+                "iupac_name": "2-[4-(2-methylpropyl)phenyl]propanoic acid",
+                "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+                "inchi_key": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+                "cid": 3672,
+                "chembl_id": "CHEMBL521",
+                "max_phase": 4,
+                "first_approval": 1974,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3672/PNG?image_size=480x480",
+                "xlogp": 3.5,
+                "tpsa": 37.3,
+                "h_bond_donors": 1,
+                "h_bond_acceptors": 2,
+                "rotatable_bonds": 4,
+                "complexity": 203,
+                "ro5_violations": 0,
+                "qed_weighted": 0.82,
+                "aromatic_rings": 1
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Ibuprofen (C13H18O2) is classified as a approved drug (phase 4) with a molecular weight of 206.28 g/mol. First documented regulatory approval occurred in 1974. Global registry tracks 1,137 clinical trial(s), backed by 72,385 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Nonsteroidal Anti-inflammatory Drug [EPC]",
+                "mechanism_of_action": "Pharmacological class from openFDA: Nonsteroidal Anti-inflammatory Drug [EPC].",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 37.3 Å² · XLogP: 3.5.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "Warnings Allergy alert: Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin. Symptoms may include: rash facial swelling asthma (wheezing) hives skin reddening shock blisters If an allergic reaction occurs, stop use and seek medical help right away. Stomach bleeding warning: This pr…",
+                "plain_explanation": "In simple terms, Ibuprofen is a small molecule molecule tracked across 5 global research registries. Its formula is C13H18O2, and researchers continue studying it across 1,137 clinical entries and 72,385 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 3672,
+                    "formula": "C13H18O2",
+                    "molecular_weight": 206.28,
+                    "iupac_name": "2-[4-(2-methylpropyl)phenyl]propanoic acid",
+                    "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+                    "inchi_key": "HEFNNWSXXWATRW-UHFFFAOYSA-N",
+                    "xlogp": 3.5,
+                    "tpsa": 37.3,
+                    "h_bond_donors": 1,
+                    "h_bond_acceptors": 2,
+                    "rotatable_bonds": 4,
+                    "complexity": 203,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/3672/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/3672"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL521",
+                    "pref_name": "IBUPROFEN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1974,
+                    "oral": true,
+                    "parenteral": true,
+                    "topical": false,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.82,
+                    "aromatic_rings": 1,
+                    "psa": 37.3,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL521/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "Ibuprofen Dye Free"
+                    ],
+                    "generic_names": [
+                        "IBUPROFEN"
+                    ],
+                    "manufacturers": [
+                        "CVS Pharmacy"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [
+                        "Nonsteroidal Anti-inflammatory Drug [EPC]"
+                    ],
+                    "indications": "Uses temporarily relieves minor aches and pains due to: headache toothache backache menstrual cramps the common cold muscular aches minor pain of arthritis temporarily reduces fever",
+                    "warnings": "Warnings Allergy alert: Ibuprofen may cause a severe allergic reaction, especially in people allergic to aspirin. Symptoms may include: rash facial swelling asthma (wheezing) hives skin reddening shock blisters If an allergic reaction occurs, stop use and seek medical help right away. Stomach bleeding warning: This pr…",
+                    "application_number": "ANDA075139"
+                },
+                "clinicaltrials": {
+                    "total_count": 1137,
+                    "studies": [
+                        {
+                            "nct_id": "NCT02966288",
+                            "title": "A Trial to Assess the Pain-control Efficacy of Intra-articular Toradol Compared to Oral NSAIDs",
+                            "status": "WITHDRAWN",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Arthritic Knee Pain"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT02966288"
+                        },
+                        {
+                            "nct_id": "NCT01243996",
+                            "title": "High-dose Ibuprofen for Patent Ductus Arteriosus (PDA) in Preterm Infant",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE2",
+                                "PHASE3"
+                            ],
+                            "conditions": [
+                                "Ductus Arteriosus, Patent"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT01243996"
+                        },
+                        {
+                            "nct_id": "NCT07785986",
+                            "title": "Curcumin Versus Ibuprofen for Exercise-Induced Muscle Damage in Physically Active Women",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Exercise-Induced Muscle Damage",
+                                "Delayed Onset Muscle Soreness (DOMS)",
+                                "Sports Recovery"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT07785986"
+                        },
+                        {
+                            "nct_id": "NCT00880373",
+                            "title": "Ibuprofen and Opioid (Morphine or Diamorphine) for Acute Pain in Sickle Cell Disease - Sickle With Ibuprofen & Morphine",
+                            "status": "TERMINATED",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Sickle Cell Disease"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00880373"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 72385,
+                    "articles": [
+                        {
+                            "pmid": "33268902",
+                            "title": "Ferroptosis: molecular mechanisms and health implications.",
+                            "journal": "Cell Res",
+                            "year": "2021",
+                            "cited_by": 3921,
+                            "authors": "Tang D, Chen X, Kang R, Kroemer G.",
+                            "url": "https://europepmc.org/article/MED/33268902"
+                        },
+                        {
+                            "pmid": "32004427",
+                            "title": "First Case of 2019 Novel Coronavirus in the United States.",
+                            "journal": "N Engl J Med",
+                            "year": "2020",
+                            "cited_by": 3759,
+                            "authors": "Holshue ML, DeBolt C, Lindquist S, Lofy KH, Wiesman J, Bruce H, Spitters C, Ericson K, Wilkerson S, Tural A, Diaz G, Cohn A, Fox L, Patel A, Gerber SI, Kim L, Tong S, Lu X, Lindstrom S, Pallansch MA, Weldon WC, Biggs HM, Uyeki TM, Pillai SK, Washington State 2019-nCoV Case Investigation Team.",
+                            "url": "https://europepmc.org/article/MED/32004427"
+                        },
+                        {
+                            "pmid": "20139336",
+                            "title": "Factors affecting wound healing.",
+                            "journal": "J Dent Res",
+                            "year": "2010",
+                            "cited_by": 3460,
+                            "authors": "Guo S, Dipietro LA.",
+                            "url": "https://europepmc.org/article/MED/20139336"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ibuprofen/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 1790,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=ibuprofen&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 1790,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22ibuprofen%22+OR+openfda.brand_name%3A%22ibuprofen%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 1790,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=ibuprofen&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 1790,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ibuprofen&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 1791,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'ibuprofen'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 1791
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:09+00:00",
+                "total_latency_ms": 1801,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:09+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "atorvastatin",
+                "name": "Atorvastatin",
+                "formula": "C33H35FN2O5",
+                "molecular_weight": 558.6,
+                "iupac_name": "(3R,5R)-7-[2-(4-fluorophenyl)-3-phenyl-4-(phenylcarbamoyl)-5-propan-2-ylpyrrol-1-yl]-3,5-dihydroxyheptanoic acid",
+                "smiles": "CC(C)C1=C(C(=C(N1CCC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4",
+                "inchi_key": "XUKUURHRXDUEBC-KAYWLYCHSA-N",
+                "cid": 60823,
+                "chembl_id": "CHEMBL1487",
+                "max_phase": 4,
+                "first_approval": 1996,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/60823/PNG?image_size=480x480",
+                "xlogp": 5,
+                "tpsa": 112,
+                "h_bond_donors": 4,
+                "h_bond_acceptors": 6,
+                "rotatable_bonds": 12,
+                "complexity": 822,
+                "ro5_violations": 2,
+                "qed_weighted": 0.16,
+                "aromatic_rings": 4
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Atorvastatin (C33H35FN2O5) is classified as a approved drug (phase 4) with a molecular weight of 558.60 g/mol. First documented regulatory approval occurred in 1996. Global registry tracks 1,210 clinical trial(s), backed by 51,488 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Small molecule",
+                "mechanism_of_action": "See cited Europe PMC literature and ChEMBL bioactivity records for detailed target-level mechanism of action.",
+                "key_highlights": [
+                    "Reports 2 Lipinski Rule of Five violation(s) — formulation tuning may assist absorption.",
+                    "Topological Polar Surface Area (TPSA): 112 Å² · XLogP: 5.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "5 WARNINGS AND PRECAUTIONS Myopathy and Rhabdomyolysis: Risk factors include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs, and higher atorvastatin calcium dosage. Discontinue atorvastatin calcium if markedly elevated CK levels occur or myopathy is dia…",
+                "plain_explanation": "In simple terms, Atorvastatin is a small molecule molecule tracked across 5 global research registries. Its formula is C33H35FN2O5, and researchers continue studying it across 1,210 clinical entries and 51,488 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 60823,
+                    "formula": "C33H35FN2O5",
+                    "molecular_weight": 558.6,
+                    "iupac_name": "(3R,5R)-7-[2-(4-fluorophenyl)-3-phenyl-4-(phenylcarbamoyl)-5-propan-2-ylpyrrol-1-yl]-3,5-dihydroxyheptanoic acid",
+                    "smiles": "CC(C)C1=C(C(=C(N1CCC(CC(CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4",
+                    "inchi_key": "XUKUURHRXDUEBC-KAYWLYCHSA-N",
+                    "xlogp": 5,
+                    "tpsa": 112,
+                    "h_bond_donors": 4,
+                    "h_bond_acceptors": 6,
+                    "rotatable_bonds": 12,
+                    "complexity": 822,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/60823/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/60823"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL1487",
+                    "pref_name": "ATORVASTATIN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1996,
+                    "oral": true,
+                    "parenteral": false,
+                    "topical": false,
+                    "ro5_violations": 2,
+                    "qed_weighted": 0.16,
+                    "aromatic_rings": 4,
+                    "psa": 111.79,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1487/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "Atorvastatin calcium"
+                    ],
+                    "generic_names": [
+                        "ATORVASTATIN CALCIUM"
+                    ],
+                    "manufacturers": [
+                        "Bryant Ranch Prepack"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [],
+                    "indications": "1 INDICATIONS AND USAGE Atorvastatin calcium tablets are indicated: To reduce the risk of: Myocardial infarction (MI), stroke, revascularization procedures, and angina in adults with multiple risk factors for coronary heart disease (CHD) but without clinically evident CHD MI and stroke in adults with type 2 diabetes mellitus with multiple risk factors for CHD but without clini…",
+                    "warnings": "5 WARNINGS AND PRECAUTIONS Myopathy and Rhabdomyolysis: Risk factors include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs, and higher atorvastatin calcium dosage. Discontinue atorvastatin calcium if markedly elevated CK levels occur or myopathy is dia…",
+                    "application_number": "ANDA211933"
+                },
+                "clinicaltrials": {
+                    "total_count": 1210,
+                    "studies": [
+                        {
+                            "nct_id": "NCT00395486",
+                            "title": "ROMEO (Rosuvastatin in Metabolic syndrOme)",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Metabolic Syndrome X"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00395486"
+                        },
+                        {
+                            "nct_id": "NCT00441597",
+                            "title": "Does Atorvastatin Reduce Ischemia-Reperfusion Injury in Humans in-Vivo?",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Ischemia Reperfusion Injury",
+                                "Cardiovascular Disease"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00441597"
+                        },
+                        {
+                            "nct_id": "NCT00138762",
+                            "title": "A Study of Torcetrapib/Atorvastatin vs Atorvastatin Alone or Placebo in Patients With High Cholesterol",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE3"
+                            ],
+                            "conditions": [
+                                "Hyperlipidemia"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00138762"
+                        },
+                        {
+                            "nct_id": "NCT01526460",
+                            "title": "Evaluation of Platelet Function After Statin Loading Dose in Patients Before Percutaneous Coronary Intervention",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE2"
+                            ],
+                            "conditions": [
+                                "Platelet Dysfunction"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT01526460"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 51488,
+                    "articles": [
+                        {
+                            "pmid": "25792098",
+                            "title": "Neuroinflammation in Alzheimer's disease.",
+                            "journal": "Lancet Neurol",
+                            "year": "2015",
+                            "cited_by": 5371,
+                            "authors": "Heneka MT, Carson MJ, El Khoury J, Landreth GE, Brosseron F, Feinstein DL, Jacobs AH, Wyss-Coray T, Vitorica J, Ransohoff RM, Herrup K, Frautschy SA, Finsen B, Brown GC, Verkhratsky A, Yamanaka K, Koistinaho J, Latz E, Halle A, Petzold GC, Town T, Morgan D, Shinohara ML, Perry VH, Holmes C, Bazan NG, Brooks DJ, Hunot S, Joseph B, Deigendesch N, Garaschuk O, Boddeke E, Dinarello CA, Breitner JC, Cole GM, Golenbock DT, Kummer MP.",
+                            "url": "https://europepmc.org/article/MED/25792098"
+                        },
+                        {
+                            "pmid": "21067804",
+                            "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials.",
+                            "journal": "Lancet",
+                            "year": "2010",
+                            "cited_by": 4838,
+                            "authors": "Cholesterol Treatment Trialists’ (CTT) Collaboration, Baigent C, Blackwell L, Emberson J, Holland LE, Reith C, Bhala N, Peto R, Barnes EH, Keech A, Simes J, Collins R.",
+                            "url": "https://europepmc.org/article/MED/21067804"
+                        },
+                        {
+                            "pmid": "33501848",
+                            "title": "Heart Disease and Stroke Statistics-2021 Update: A Report From the American Heart Association.",
+                            "journal": "Circulation",
+                            "year": "2021",
+                            "cited_by": 4622,
+                            "authors": "Virani SS, Alonso A, Aparicio HJ, Benjamin EJ, Bittencourt MS, Callaway CW, Carson AP, Chamberlain AM, Cheng S, Delling FN, Elkind MSV, Evenson KR, Ferguson JF, Gupta DK, Khan SS, Kissela BM, Knutson KL, Lee CD, Lewis TT, Liu J, Loop MS, Lutsey PL, Ma J, Mackey J, Martin SS, Matchar DB, Mussolino ME, Navaneethan SD, Perak AM, Roth GA, Samad Z, Satou GM, Schroeder EB, Shah SH, Shay CM, Stokes A, VanWagner LB, Wang NY, Tsao CW, American Heart Association Council on Epidemiology and Prevention Statistics Committee and Stroke Statistics Subcommittee.",
+                            "url": "https://europepmc.org/article/MED/33501848"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/atorvastatin/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 10546,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=atorvastatin&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 10546,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22atorvastatin%22+OR+openfda.brand_name%3A%22atorvastatin%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 10546,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=atorvastatin&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 10547,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=atorvastatin&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 10548,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'atorvastatin'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 10548
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:20+00:00",
+                "total_latency_ms": 10559,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:20+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "amoxicillin",
+                "name": "Amoxicillin",
+                "formula": "C16H19N3O5S",
+                "molecular_weight": 365.4,
+                "iupac_name": "(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+                "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+                "inchi_key": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+                "cid": 33613,
+                "chembl_id": "CHEMBL1082",
+                "max_phase": 4,
+                "first_approval": 1974,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/33613/PNG?image_size=480x480",
+                "xlogp": -2,
+                "tpsa": 158,
+                "h_bond_donors": 4,
+                "h_bond_acceptors": 7,
+                "rotatable_bonds": 4,
+                "complexity": 590,
+                "ro5_violations": 0,
+                "qed_weighted": 0.55,
+                "aromatic_rings": 1
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Amoxicillin (C16H19N3O5S) is classified as a approved drug (phase 4) with a molecular weight of 365.40 g/mol. First documented regulatory approval occurred in 1974. Global registry tracks 1,106 clinical trial(s), backed by 116,711 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Small molecule",
+                "mechanism_of_action": "See cited Europe PMC literature and ChEMBL bioactivity records for detailed target-level mechanism of action.",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 158 Å² · XLogP: -2.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "5 WARNINGS AND PRECAUTIONS Serious (including fatal) hypersensitivity reactions: Discontinue amoxicillin and clavulanate potassium for oral suspension, 600 mg/42.9 mg per 5 mL if a reaction occurs and institute appropriate therapy. ( 5.1 ) Severe cutaneous adverse reactions (SCAR): Monitor closely. Discontinue if rash…",
+                "plain_explanation": "In simple terms, Amoxicillin is a small molecule molecule tracked across 5 global research registries. Its formula is C16H19N3O5S, and researchers continue studying it across 1,106 clinical entries and 116,711 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 33613,
+                    "formula": "C16H19N3O5S",
+                    "molecular_weight": 365.4,
+                    "iupac_name": "(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+                    "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+                    "inchi_key": "LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+                    "xlogp": -2,
+                    "tpsa": 158,
+                    "h_bond_donors": 4,
+                    "h_bond_acceptors": 7,
+                    "rotatable_bonds": 4,
+                    "complexity": 590,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/33613/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/33613"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL1082",
+                    "pref_name": "AMOXICILLIN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1974,
+                    "oral": true,
+                    "parenteral": false,
+                    "topical": false,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.55,
+                    "aromatic_rings": 1,
+                    "psa": 132.96,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1082/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "amoxicillin and clavulanate potassium"
+                    ],
+                    "generic_names": [
+                        "AMOXICILLIN AND CLAVULANATE POTASSIUM"
+                    ],
+                    "manufacturers": [
+                        "Chartwell RX, LLC"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [],
+                    "indications": "1 INDICATIONS AND USAGE Amoxicillin and clavulanate potassium for oral suspension, 600 mg/42.9 mg per 5 mL is indicated for the treatment of pediatric patients aged 3 months to 12 years weighing less than or equal to 40 kg with: Recurrent or persistent acute otitis media due to S. pneumoniae (penicillin MICs less than or equal to 2 mcg/mL), H. influenzae (including beta-lactam…",
+                    "warnings": "5 WARNINGS AND PRECAUTIONS Serious (including fatal) hypersensitivity reactions: Discontinue amoxicillin and clavulanate potassium for oral suspension, 600 mg/42.9 mg per 5 mL if a reaction occurs and institute appropriate therapy. ( 5.1 ) Severe cutaneous adverse reactions (SCAR): Monitor closely. Discontinue if rash…",
+                    "application_number": "ANDA065162"
+                },
+                "clinicaltrials": {
+                    "total_count": 1106,
+                    "studies": [
+                        {
+                            "nct_id": "NCT06827496",
+                            "title": "Initial Oral Antibiotics for Bone and Joint Infections in Children",
+                            "status": "RECRUITING",
+                            "phases": [],
+                            "conditions": [
+                                "Osteomyelitis Acute",
+                                "Septic Arthritis",
+                                "Bone Infection"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT06827496"
+                        },
+                        {
+                            "nct_id": "NCT03986996",
+                            "title": "Antimicrobial Therapy for Ulcerative Colitis (UC)",
+                            "status": "TERMINATED",
+                            "phases": [
+                                "PHASE2"
+                            ],
+                            "conditions": [
+                                "Ulcerative Colitis"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT03986996"
+                        },
+                        {
+                            "nct_id": "NCT05664568",
+                            "title": "The BLAST- 1 Trial - Cephalexin+Amoxicillin-clavulanate for Tuberculosis",
+                            "status": "UNKNOWN",
+                            "phases": [
+                                "PHASE2"
+                            ],
+                            "conditions": [
+                                "Tuberculosis, Pulmonary"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05664568"
+                        },
+                        {
+                            "nct_id": "NCT05020327",
+                            "title": "Inpatient Penicillin Allergy Delabeling Study",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE4"
+                            ],
+                            "conditions": [
+                                "Penicillin Allergy",
+                                "Penicillin Sensitivity",
+                                "Penicillin Reaction"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05020327"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 116711,
+                    "articles": [
+                        {
+                            "pmid": "22125349",
+                            "title": "Alginate: properties and biomedical applications.",
+                            "journal": "Prog Polym Sci",
+                            "year": "2012",
+                            "cited_by": 4345,
+                            "authors": "Lee KY, Mooney DJ.",
+                            "url": "https://europepmc.org/article/MED/22125349"
+                        },
+                        {
+                            "pmid": "22782487",
+                            "title": "Identification of acquired antimicrobial resistance genes.",
+                            "journal": "J Antimicrob Chemother",
+                            "year": "2012",
+                            "cited_by": 4316,
+                            "authors": "Zankari E, Hasman H, Cosentino S, Vestergaard M, Rasmussen S, Lund O, Aarestrup FM, Larsen MV.",
+                            "url": "https://europepmc.org/article/MED/22782487"
+                        },
+                        {
+                            "pmid": "17278083",
+                            "title": "Infectious Diseases Society of America/American Thoracic Society consensus guidelines on the management of community-acquired pneumonia in adults.",
+                            "journal": "Clin Infect Dis",
+                            "year": "2007",
+                            "cited_by": 4130,
+                            "authors": "Mandell LA, Wunderink RG, Anzueto A, Bartlett JG, Campbell GD, Dean NC, Dowell SF, File TM, Musher DM, Niederman MS, Torres A, Whitney CG, Infectious Diseases Society of America, American Thoracic Society.",
+                            "url": "https://europepmc.org/article/MED/17278083"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amoxicillin/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 1732,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=amoxicillin&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 1732,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22amoxicillin%22+OR+openfda.brand_name%3A%22amoxicillin%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 1732,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=amoxicillin&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 1732,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=amoxicillin&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 1733,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'amoxicillin'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 1733
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:22+00:00",
+                "total_latency_ms": 1742,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:22+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "approved",
+            "molecule": {
+                "query": "acetaminophen",
+                "name": "Acetaminophen",
+                "formula": "C8H9NO2",
+                "molecular_weight": 151.16,
+                "iupac_name": "N-(4-hydroxyphenyl)acetamide",
+                "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+                "inchi_key": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+                "cid": 1983,
+                "chembl_id": "CHEMBL112",
+                "max_phase": 4,
+                "first_approval": 1968,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1983/PNG?image_size=480x480",
+                "xlogp": 0.5,
+                "tpsa": 49.3,
+                "h_bond_donors": 2,
+                "h_bond_acceptors": 2,
+                "rotatable_bonds": 1,
+                "complexity": 139,
+                "ro5_violations": 0,
+                "qed_weighted": 0.6,
+                "aromatic_rings": 1
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Acetaminophen (C8H9NO2) is classified as a approved drug (phase 4) with a molecular weight of 151.16 g/mol. First documented regulatory approval occurred in 1968. Global registry tracks 2,168 clinical trial(s), backed by 94,680 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Small molecule",
+                "mechanism_of_action": "See cited Europe PMC literature and ChEMBL bioactivity records for detailed target-level mechanism of action.",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 49.3 Å² · XLogP: 0.5.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Sy…",
+                "plain_explanation": "In simple terms, Acetaminophen is a small molecule molecule tracked across 5 global research registries. Its formula is C8H9NO2, and researchers continue studying it across 2,168 clinical entries and 94,680 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 1983,
+                    "formula": "C8H9NO2",
+                    "molecular_weight": 151.16,
+                    "iupac_name": "N-(4-hydroxyphenyl)acetamide",
+                    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+                    "inchi_key": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+                    "xlogp": 0.5,
+                    "tpsa": 49.3,
+                    "h_bond_donors": 2,
+                    "h_bond_acceptors": 2,
+                    "rotatable_bonds": 1,
+                    "complexity": 139,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/1983/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/1983"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL112",
+                    "pref_name": "ACETAMINOPHEN",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1968,
+                    "oral": true,
+                    "parenteral": true,
+                    "topical": true,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.6,
+                    "aromatic_rings": 1,
+                    "psa": 49.33,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL112/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "Pain Reliever Extra Strength"
+                    ],
+                    "generic_names": [
+                        "ACETAMINOPHEN"
+                    ],
+                    "manufacturers": [
+                        "Valu Merchandisers Company"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [],
+                    "indications": "Uses temporarily relieves minor aches and pains due to: headache the common cold backache minor pain of arthritis toothache muscular aches premenstrual and menstrual cramps temporarily reduces fever",
+                    "warnings": "Warnings Liver warning: This product contains acetaminophen. Severe liver damage may occur if you take more than 4,000 mg of acetaminophen in 24 hours with other drugs containing acetaminophen 3 or more alcoholic drinks every day while using this product Allergy alert: Acetaminophen may cause severe skin reactions. Sy…",
+                    "application_number": "M013"
+                },
+                "clinicaltrials": {
+                    "total_count": 2168,
+                    "studies": [
+                        {
+                            "nct_id": "NCT03604796",
+                            "title": "Alternative Paracetamol Treatments for the Neonate With a hsPDA",
+                            "status": "UNKNOWN",
+                            "phases": [
+                                "PHASE2",
+                                "PHASE3"
+                            ],
+                            "conditions": [
+                                "Ductus Arteriosus, Patent"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT03604796"
+                        },
+                        {
+                            "nct_id": "NCT02339597",
+                            "title": "Therapy Adherence of APAP Therapy Initiation in Sleep-lab Versus at Home",
+                            "status": "UNKNOWN",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Patient Compliance"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT02339597"
+                        },
+                        {
+                            "nct_id": "NCT03471442",
+                            "title": "Erector Spinae Plane Block Versus Paravertebral Block",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Breast Cancer",
+                                "Pain, Postoperative",
+                                "Anesthesia, Local"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT03471442"
+                        },
+                        {
+                            "nct_id": "NCT00536068",
+                            "title": "Platelet Inhibition by Aspirin, Acetaminophen and NSAID",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Hemostasis"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00536068"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 94680,
+                    "articles": [
+                        {
+                            "pmid": "18436948",
+                            "title": "GRADE: an emerging consensus on rating quality of evidence and strength of recommendations.",
+                            "journal": "BMJ",
+                            "year": "2008",
+                            "cited_by": 18918,
+                            "authors": "Guyatt GH, Oxman AD, Vist GE, Kunz R, Falck-Ytter Y, Alonso-Coello P, Schünemann HJ, GRADE Working Group.",
+                            "url": "https://europepmc.org/article/MED/18436948"
+                        },
+                        {
+                            "pmid": "29126136",
+                            "title": "DrugBank 5.0: a major update to the DrugBank database for 2018.",
+                            "journal": "Nucleic Acids Res",
+                            "year": "2018",
+                            "cited_by": 6089,
+                            "authors": "Wishart DS, Feunang YD, Guo AC, Lo EJ, Marcu A, Grant JR, Sajed T, Johnson D, Li C, Sayeeda Z, Assempour N, Iynkkaran I, Liu Y, Maciejewski A, Gale N, Wilson A, Chin L, Cummings R, Le D, Pon A, Knox C, Wilson M.",
+                            "url": "https://europepmc.org/article/MED/29126136"
+                        },
+                        {
+                            "pmid": "17237348",
+                            "title": "Nitric oxide and peroxynitrite in health and disease.",
+                            "journal": "Physiol Rev",
+                            "year": "2007",
+                            "cited_by": 4422,
+                            "authors": "Pacher P, Beckman JS, Liaudet L.",
+                            "url": "https://europepmc.org/article/MED/17237348"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminophen/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 10616,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=acetaminophen&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 10616,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22acetaminophen%22+OR+openfda.brand_name%3A%22acetaminophen%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 10616,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=acetaminophen&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 10616,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=acetaminophen&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 10617,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'acetaminophen'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 10617
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:33+00:00",
+                "total_latency_ms": 10627,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:33+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "bioactive",
+            "molecule": {
+                "query": "caffeine",
+                "name": "Caffeine",
+                "formula": "C8H10N4O2",
+                "molecular_weight": 194.19,
+                "iupac_name": "1,3,7-trimethylpurine-2,6-dione",
+                "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+                "inchi_key": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+                "cid": 2519,
+                "chembl_id": "CHEMBL113",
+                "max_phase": 4,
+                "first_approval": 1948,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2519/PNG?image_size=480x480",
+                "xlogp": -0.1,
+                "tpsa": 58.4,
+                "h_bond_donors": 0,
+                "h_bond_acceptors": 3,
+                "rotatable_bonds": 0,
+                "complexity": 293,
+                "ro5_violations": 0,
+                "qed_weighted": 0.54,
+                "aromatic_rings": 2
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Caffeine (C8H10N4O2) is classified as a approved drug (phase 4) with a molecular weight of 194.19 g/mol. First documented regulatory approval occurred in 1948. Global registry tracks 1,266 clinical trial(s), backed by 152,441 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Central Nervous System Stimulant [EPC], Methylxanthine [EPC]",
+                "mechanism_of_action": "Pharmacological class from openFDA: Central Nervous System Stimulant [EPC]; Methylxanthine [EPC].",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 58.4 Å² · XLogP: -0.1.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "Warnings For occasional use only Caffeine warning: The recommended dose of this product contains about as much caffeine as a cup of coffee. Limit the use of caffeine-containing medications, foods, or beverages while taking this product because too much caffeine may cause nervousness, irritability, sleeplessness, and,…",
+                "plain_explanation": "In simple terms, Caffeine is a small molecule molecule tracked across 5 global research registries. Its formula is C8H10N4O2, and researchers continue studying it across 1,266 clinical entries and 152,441 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 2519,
+                    "formula": "C8H10N4O2",
+                    "molecular_weight": 194.19,
+                    "iupac_name": "1,3,7-trimethylpurine-2,6-dione",
+                    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+                    "inchi_key": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+                    "xlogp": -0.1,
+                    "tpsa": 58.4,
+                    "h_bond_donors": 0,
+                    "h_bond_acceptors": 3,
+                    "rotatable_bonds": 0,
+                    "complexity": 293,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/2519/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2519"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL113",
+                    "pref_name": "CAFFEINE",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 4,
+                    "first_approval": 1948,
+                    "oral": true,
+                    "parenteral": true,
+                    "topical": true,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.54,
+                    "aromatic_rings": 2,
+                    "psa": 61.82,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL113/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "Stay Awake"
+                    ],
+                    "generic_names": [
+                        "CAFFEINE"
+                    ],
+                    "manufacturers": [
+                        "Kroger Company"
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [
+                        "Central Nervous System Stimulant [EPC]",
+                        "Methylxanthine [EPC]"
+                    ],
+                    "indications": "Use helps restore mental alertness or wakefulness when experiencing fatigue or drowsiness",
+                    "warnings": "Warnings For occasional use only Caffeine warning: The recommended dose of this product contains about as much caffeine as a cup of coffee. Limit the use of caffeine-containing medications, foods, or beverages while taking this product because too much caffeine may cause nervousness, irritability, sleeplessness, and,…",
+                    "application_number": "M011"
+                },
+                "clinicaltrials": {
+                    "total_count": 1266,
+                    "studies": [
+                        {
+                            "nct_id": "NCT00017810",
+                            "title": "The Healthy Life Choices Project in HIV-Positive Patients",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE2"
+                            ],
+                            "conditions": [
+                                "Diarrhea",
+                                "HIV Infections"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT00017810"
+                        },
+                        {
+                            "nct_id": "NCT01710761",
+                            "title": "Effects of Neo40(TM) With Caffeine on Cycling Time Trial Performance",
+                            "status": "UNKNOWN",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Healthy"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT01710761"
+                        },
+                        {
+                            "nct_id": "NCT05715073",
+                            "title": "Improving Cognition With Neurodegradation Countermeasure",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Hemodynamics",
+                                "Caffeine",
+                                "TeaCrine"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT05715073"
+                        },
+                        {
+                            "nct_id": "NCT01973946",
+                            "title": "Cancer Symptom Monitoring Telephone System With Nurse Practitioner (NP) Follow up",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Cancer"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT01973946"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 152441,
+                    "articles": [
+                        {
+                            "pmid": "17562483",
+                            "title": "Apoptosis: a review of programmed cell death.",
+                            "journal": "Toxicol Pathol",
+                            "year": "2007",
+                            "cited_by": 9690,
+                            "authors": "Elmore S.",
+                            "url": "https://europepmc.org/article/MED/17562483"
+                        },
+                        {
+                            "pmid": "23509883",
+                            "title": "Visible light photoredox catalysis with transition metal complexes: applications in organic synthesis.",
+                            "journal": "Chem Rev",
+                            "year": "2013",
+                            "cited_by": 4923,
+                            "authors": "Prier CK, Rankic DA, MacMillan DW.",
+                            "url": "https://europepmc.org/article/MED/23509883"
+                        },
+                        {
+                            "pmid": "27222591",
+                            "title": "2016 European Guidelines on cardiovascular disease prevention in clinical practice: The Sixth Joint Task Force of the European Society of Cardiology and Other Societies on Cardiovascular Disease Prevention in Clinical Practice (constituted by representatives of 10 societies and by invited experts)Developed with the special contribution of the European Association for Cardiovascular Prevention &amp; Rehabilitation (EACPR).",
+                            "journal": "Eur Heart J",
+                            "year": "2016",
+                            "cited_by": 4520,
+                            "authors": "Piepoli MF, Hoes AW, Agewall S, Albus C, Brotons C, Catapano AL, Cooney MT, Corrà U, Cosyns B, Deaton C, Graham I, Hall MS, Hobbs FDR, Løchen ML, Löllgen H, Marques-Vidal P, Perk J, Prescott E, Redon J, Richter DJ, Sattar N, Smulders Y, Tiberi M, van der Worp HB, van Dis I, Verschuren WMM, Binno S, ESC Scientific Document Group.",
+                            "url": "https://europepmc.org/article/MED/27222591"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/caffeine/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 6928,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=caffeine&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 6928,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22caffeine%22+OR+openfda.brand_name%3A%22caffeine%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 6928,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=caffeine&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 6928,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=caffeine&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 6929,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'caffeine'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 6929
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:40+00:00",
+                "total_latency_ms": 6937,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:40+00:00",
+                "sync_engine": "php"
+            }
+        },
+        {
+            "ok": true,
+            "category_tag": "bioactive",
+            "molecule": {
+                "query": "kaempferol",
+                "name": "Kaempferol",
+                "formula": "C15H10O6",
+                "molecular_weight": 286.24,
+                "iupac_name": "3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+                "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+                "inchi_key": "IYRMWMYZSQPJKC-UHFFFAOYSA-N",
+                "cid": 5280863,
+                "chembl_id": "CHEMBL150",
+                "max_phase": 1,
+                "first_approval": null,
+                "molecule_type": "Small molecule",
+                "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5280863/PNG?image_size=480x480",
+                "xlogp": 1.9,
+                "tpsa": 107,
+                "h_bond_donors": 4,
+                "h_bond_acceptors": 6,
+                "rotatable_bonds": 1,
+                "complexity": 451,
+                "ro5_violations": 0,
+                "qed_weighted": 0.55,
+                "aromatic_rings": 3
+            },
+            "ai_enrichment": {
+                "provider": "Demo AI Synthesizer (Free · No Key Needed)",
+                "model": "rule-based-v1",
+                "used_live_llm": false,
+                "executive_summary": "Kaempferol (C15H10O6) is classified as a early clinical (phase 1) with a molecular weight of 286.24 g/mol. Global registry tracks 5 clinical trial(s), backed by 46,122 indexed scientific publications in Europe PMC.",
+                "therapeutic_category": "Small molecule",
+                "mechanism_of_action": "See cited Europe PMC literature and ChEMBL bioactivity records for detailed target-level mechanism of action.",
+                "key_highlights": [
+                    "Compliant with Lipinski Rule of Five (0 violations) — favorable oral drug-likeness.",
+                    "Topological Polar Surface Area (TPSA): 107 Å² · XLogP: 1.9.",
+                    "Documented FDA administration route(s): ORAL.",
+                    "Cross-verified across 5 of 5 international scientific databases."
+                ],
+                "safety_overview": "Warnings ·This product can be taken for an extended periodof time, but it is not intended to substitutemedication. · Pregnant women and individuals with allergiesshould use this product only under the guidance of aphysician. Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives When using…",
+                "plain_explanation": "In simple terms, Kaempferol is a small molecule molecule tracked across 5 global research registries. Its formula is C15H10O6, and researchers continue studying it across 5 clinical entries and 46,122 scientific articles.",
+                "confidence_score": 97
+            },
+            "sources": {
+                "pubchem": {
+                    "cid": 5280863,
+                    "formula": "C15H10O6",
+                    "molecular_weight": 286.24,
+                    "iupac_name": "3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+                    "smiles": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+                    "inchi_key": "IYRMWMYZSQPJKC-UHFFFAOYSA-N",
+                    "xlogp": 1.9,
+                    "tpsa": 107,
+                    "h_bond_donors": 4,
+                    "h_bond_acceptors": 6,
+                    "rotatable_bonds": 1,
+                    "complexity": 451,
+                    "charge": 0,
+                    "structure_image_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5280863/PNG?image_size=480x480",
+                    "record_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280863"
+                },
+                "chembl": {
+                    "chembl_id": "CHEMBL150",
+                    "pref_name": "KAEMPFEROL",
+                    "molecule_type": "Small molecule",
+                    "max_phase": 1,
+                    "first_approval": null,
+                    "oral": false,
+                    "parenteral": false,
+                    "topical": false,
+                    "ro5_violations": 0,
+                    "qed_weighted": 0.55,
+                    "aromatic_rings": 3,
+                    "psa": 111.13,
+                    "record_url": "https://www.ebi.ac.uk/chembl/compound_report_card/CHEMBL150/"
+                },
+                "openfda": {
+                    "brand_names": [
+                        "JinXianLian Hepato-Enzyme Regulating Agent"
+                    ],
+                    "generic_names": [
+                        "ANOECTOCHILUS LOBBIANUS, RUTIN, QUERCETIN, KAEMPFEROL"
+                    ],
+                    "manufacturers": [
+                        "Jiangxi Linyao Ecology Agriculture & Forestry Development Co., Ltd."
+                    ],
+                    "routes": [
+                        "ORAL"
+                    ],
+                    "pharm_class_epc": [],
+                    "indications": "Uses · Supports liver health · Helps maintain healthy blood sugar levels · Promotes healthy blood pressure · Supports kidney function & fluid balance · Provides antioxidant & cellular health support",
+                    "warnings": "Warnings ·This product can be taken for an extended periodof time, but it is not intended to substitutemedication. · Pregnant women and individuals with allergiesshould use this product only under the guidance of aphysician. Ask a doctor or pharmacist before use if you are taking tranquilizers or sedatives When using…",
+                    "application_number": null
+                },
+                "clinicaltrials": {
+                    "total_count": 5,
+                    "studies": [
+                        {
+                            "nct_id": "NCT07322406",
+                            "title": "Kaempferol Absorption and Pharmacokinetics Evaluation",
+                            "status": "RECRUITING",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "No Disease",
+                                "Mitochondria Health",
+                                "Longevity"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT07322406"
+                        },
+                        {
+                            "nct_id": "NCT06060691",
+                            "title": "the Ameliorating Effects of Antioxidant Gel on Female Arousal Disorder and Sexual Dysfunction",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "PHASE1"
+                            ],
+                            "conditions": [
+                                "Female Sexual Dysfunction"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT06060691"
+                        },
+                        {
+                            "nct_id": "NCT07156799",
+                            "title": "Kaempferol Gel , Alkaline Phosphatase Activity , Bone Density Around Dental Implants",
+                            "status": "COMPLETED",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Peri-implant Bone Healing and Osseointegration"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT07156799"
+                        },
+                        {
+                            "nct_id": "NCT07458334",
+                            "title": "Skincare Benefits of Kaempferol-Containing Masks",
+                            "status": "RECRUITING",
+                            "phases": [
+                                "NA"
+                            ],
+                            "conditions": [
+                                "Skin Biophysical Properties"
+                            ],
+                            "url": "https://clinicaltrials.gov/study/NCT07458334"
+                        }
+                    ]
+                },
+                "europepmc": {
+                    "hit_count": 46122,
+                    "articles": [
+                        {
+                            "pmid": "9751507",
+                            "title": "Interaction of estrogenic chemicals and phytoestrogens with estrogen receptor beta.",
+                            "journal": "Endocrinology",
+                            "year": "1998",
+                            "cited_by": 3017,
+                            "authors": "Kuiper GG, Lemmen JG, Carlsson B, Corton JC, Safe SH, van der Saag PT, van der Burg B, Gustafsson JA.",
+                            "url": "https://europepmc.org/article/MED/9751507"
+                        },
+                        {
+                            "pmid": "28620474",
+                            "title": "Flavonoids: an overview.",
+                            "journal": "J Nutr Sci",
+                            "year": "2016",
+                            "cited_by": 2939,
+                            "authors": "Panche AN, Diwan AD, Chandra SR.",
+                            "url": "https://europepmc.org/article/MED/28620474"
+                        },
+                        {
+                            "pmid": "20716914",
+                            "title": "Plant polyphenols as dietary antioxidants in human health and disease.",
+                            "journal": "Oxid Med Cell Longev",
+                            "year": "2009",
+                            "cited_by": 2386,
+                            "authors": "Pandey KB, Rizvi SI.",
+                            "url": "https://europepmc.org/article/MED/20716914"
+                        }
+                    ]
+                }
+            },
+            "sources_status": [
+                {
+                    "id": "pubchem",
+                    "label": "PubChem",
+                    "region": "USA · NCBI/NIH",
+                    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/kaempferol/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,ConnectivitySMILES,InChIKey,XLogP,TPSA,HBondDonorCount,HBondAcceptorCount,RotatableBondCount,Complexity,Charge/JSON",
+                    "http_code": 200,
+                    "latency_ms": 1462,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "chembl",
+                    "label": "ChEMBL",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json?q=kaempferol&limit=5",
+                    "http_code": 200,
+                    "latency_ms": 1462,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "openfda",
+                    "label": "openFDA",
+                    "region": "USA · U.S. FDA",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name%3A%22kaempferol%22+OR+openfda.brand_name%3A%22kaempferol%22&limit=1",
+                    "http_code": 200,
+                    "latency_ms": 1462,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "clinicaltrials",
+                    "label": "ClinicalTrials.gov",
+                    "region": "USA · NLM/NIH",
+                    "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=kaempferol&pageSize=4&countTotal=true",
+                    "http_code": 200,
+                    "latency_ms": 1462,
+                    "status": "ok",
+                    "error": null
+                },
+                {
+                    "id": "europepmc",
+                    "label": "Europe PMC",
+                    "region": "Europe · EMBL-EBI",
+                    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=kaempferol&format=json&pageSize=3&sort=CITED%20desc",
+                    "http_code": 200,
+                    "latency_ms": 1463,
+                    "status": "ok",
+                    "error": null
+                }
+            ],
+            "pipeline_trace": [
+                {
+                    "step": "Frontend Query",
+                    "status": "ok",
+                    "detail": "Requested 'kaempferol'",
+                    "latency_ms": 2
+                },
+                {
+                    "step": "5-API Parallel Fetch",
+                    "status": "ok",
+                    "detail": "5/5 international databases matched",
+                    "latency_ms": 1463
+                },
+                {
+                    "step": "Normalize & Merge",
+                    "status": "ok",
+                    "detail": "Unified formula, MW, SMILES, trials & literature",
+                    "latency_ms": 4
+                },
+                {
+                    "step": "OpenAI Enrichment",
+                    "status": "fallback",
+                    "detail": "Demo AI Synthesizer (Free · No Key Needed)",
+                    "latency_ms": 0
+                },
+                {
+                    "step": "JSON Response",
+                    "status": "ok",
+                    "detail": "Delivered to Kefoli-style Molecules UI",
+                    "latency_ms": 1
+                }
+            ],
+            "meta": {
+                "engine": "php-5api-bridge",
+                "generated_at": "2026-12-31T10:16:42+00:00",
+                "total_latency_ms": 1472,
+                "active_sources_count": 5,
+                "served_from_cache": false,
+                "synced_at": "2026-12-31T10:16:42+00:00",
+                "sync_engine": "php"
+            }
+        }
+    ]
+}
