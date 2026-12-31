@@ -1,3 +1,6 @@
 .env
 cache/
 data/*.tmp.*
+.env.*
+node_modules/
+.DS_Store
