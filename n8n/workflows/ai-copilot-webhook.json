@@ -1,0 +1,104 @@
+{
+  "name": "MolecuFlow — AI Research Copilot Webhook (RAG + Free LLM Fallback)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## 🤖 MolecuFlow AI Copilot Webhook\n\nAnswers natural-language molecule questions (English or Hinglish!) grounded in the live 5-API context passed by the frontend.\n\n**Endpoint:** `POST http://localhost:5678/webhook/molecule-copilot`\n**Body:** `{ \"message\": \"Compare Aspirin vs Ibuprofen\", \"active_molecule\": \"Aspirin\", \"context\": \"...\" }`\n\nPlug in **OpenAI**, **Google Gemini Free**, **Groq Free**, or **Local Ollama** in the **AI Copilot LLM** node — otherwise the fallback synthesizer replies cleanly with $0 cost!",
+        "height": 230,
+        "width": 470,
+        "color": 4
+      },
+      "id": "copilot-note",
+      "name": "Setup Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [60, -160]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "molecule-copilot",
+        "responseMode": "responseNode",
+        "options": { "allowedOrigins": "*" }
+      },
+      "id": "copilot-webhook",
+      "name": "Copilot Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [80, 220],
+      "webhookId": "molecuflow-copilot"
+    },
+    {
+      "parameters": {
+        "jsCode": "const input = $input.first().json || {};\nconst body = input.body || input;\nconst message = String(body.message || body.question || 'Summarize available molecules').trim().slice(0, 600);\nconst context = String(body.context || 'No catalog context provided.');\nconst aiConfig = body.ai_config || {};\nreturn [{\n  json: {\n    message,\n    context,\n    ai_api_url: aiConfig.api_url || 'https://api.openai.com/v1/chat/completions',\n    ai_api_key: aiConfig.api_key || '',\n    ai_model: aiConfig.model || 'gpt-4o-mini',\n    ai_provider: aiConfig.provider || 'OpenAI (via n8n)',\n    llm_payload: {\n      model: aiConfig.model || 'gpt-4o-mini',\n      temperature: 0.25,\n      messages: [\n        { role: 'system', content: 'You are MolecuFlow AI Copilot. Answer strictly from the provided 5-API molecule context in the user language (English or Hinglish). Cite databases concisely.' },\n        { role: 'user', content: `CONTEXT:\\n${context}\\n\\nQUESTION: ${message}` }\n      ]\n    }\n  }\n}];"
+      },
+      "id": "copilot-prep",
+      "name": "Build RAG Prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [320, 220]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.ai_api_url }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "Content-Type", "value": "application/json" },
+            { "name": "Authorization", "value": "={{ $json.ai_api_key ? 'Bearer ' + $json.ai_api_key : '' }}" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.llm_payload) }}",
+        "options": { "timeout": 20000 }
+      },
+      "id": "copilot-llm",
+      "name": "AI Copilot LLM",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [580, 220],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const prep = $('Build RAG Prompt').first().json;\nconst llm = $input.first().json || {};\nconst content = llm?.choices?.[0]?.message?.content;\nconst usedLive = Boolean(content && String(content).trim());\nconst answer = usedLive\n  ? String(content).trim()\n  : `n8n Copilot received your question (\"${prep.message}\"). No live LLM key was attached, so plug in a free Google Gemini, Groq, or Ollama key in Engine Settings to activate generative replies.`;\nreturn [{\n  json: {\n    ok: true,\n    provider: usedLive ? prep.ai_provider : 'n8n Copilot Fallback (Free · No Key)',\n    used_live_llm: usedLive,\n    answer,\n    citations: ['n8n Webhook', 'PubChem', 'ChEMBL', 'openFDA', 'ClinicalTrials.gov', 'Europe PMC'],\n    follow_ups: ['Compare Aspirin vs Ibuprofen', 'Which molecules pass Lipinski RO5?', 'Explain in Hinglish']\n  }\n}];"
+      },
+      "id": "copilot-format",
+      "name": "Format Copilot Reply",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [840, 220]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseCode": 200,
+          "responseHeaders": {
+            "entries": [
+              { "name": "Access-Control-Allow-Origin", "value": "*" },
+              { "name": "Content-Type", "value": "application/json" }
+            ]
+          }
+        }
+      },
+      "id": "copilot-respond",
+      "name": "Respond Copilot",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [1100, 220]
+    }
+  ],
+  "connections": {
+    "Copilot Webhook": { "main": [[{ "node": "Build RAG Prompt", "type": "main", "index": 0 }]] },
+    "Build RAG Prompt": { "main": [[{ "node": "AI Copilot LLM", "type": "main", "index": 0 }]] },
+    "AI Copilot LLM": { "main": [[{ "node": "Format Copilot Reply", "type": "main", "index": 0 }]] },
+    "Format Copilot Reply": { "main": [[{ "node": "Respond Copilot", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": { "executionOrder": "v1" },
+  "tags": [{ "name": "ai-copilot" }, { "name": "molecules" }, { "name": "rag" }]
+}

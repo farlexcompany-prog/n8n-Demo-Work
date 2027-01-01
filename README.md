@@ -112,6 +112,19 @@ Optional `.env` settings for sync:
 
 ---
 
+## Advanced AI Studio (`api/ai.php` — $0 Free Out of the Box!)
+
+Works immediately without a paid API key using transparent medicinal-chemistry rules grounded strictly in the live 5-API catalog — and upgrades automatically to live **OpenAI**, **Google Gemini Free**, **Groq Free**, or **Local Ollama** when configured in `.env` or **Engine Settings**:
+
+1. **AI Research Copilot** (`action=chat`, floating **Ask AI** drawer + top-nav button): Ask natural-language questions in **English or Hinglish** (*"Compare Aspirin vs Ibuprofen"*, *"Metformin simple Hinglish mein samjhao"*, *"Lipinski & Veber pass karne wale molecules dikhao"*). Includes source citation pills & follow-up suggestions.
+2. **AI Head-to-Head Comparator** (`action=compare`, **AI Compare** tab + `⇄` button on cards): Side-by-side 2D structures, **6-axis SVG Radar Chart**, dual descriptor progress bars, and AI B2B Positioning Verdict.
+3. **AI ADMET & Formulation Lab** (`action=admet`, inside every Molecule Detail modal): Computes **Lipinski Rule of Five**, **Veber Oral Rule**, **BOILED-Egg GI & BBB predictions**, **Pfizer 3/75 toxicity watch**, **Readiness Score (0–100)**, and formulation recommendations.
+4. **AI B2B Datasheet Studio** (`action=datasheet`, inside Molecule Detail modal): Generates a Cafoli-style executive Markdown datasheet with **Copy Markdown**, **Download `.md`**, and **Print / Save PDF**.
+5. **AI Smart Intent Search**: Typing descriptive phrases (e.g., `"pain reliever"`, `"diabetes"`, `"cholesterol"`) highlights matching catalog molecules right under the hero search bar.
+6. **Bonus n8n Workflow**: Import [n8n/workflows/ai-copilot-webhook.json](n8n/workflows/ai-copilot-webhook.json) to expose `POST /webhook/molecule-copilot` inside n8n!
+
+---
+
 ## Project Structure
 
 ```text

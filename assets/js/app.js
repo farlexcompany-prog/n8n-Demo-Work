@@ -225,7 +225,10 @@
             <p class="mol-summary-short">${escapeHtml(ai.executive_summary || '')}</p>
             <div class="mol-card-footer">
               <div class="source-dots">${dotsHtml}</div>
-              <span class="inspect-cta">Inspect →</span>
+              <div class="card-quick-actions">
+                <button type="button" class="mini-compare-btn" data-compare="${escapeHtml(m.query || m.name)}" title="Add ${escapeHtml(m.name)} to AI Comparator">⇄</button>
+                <span class="inspect-cta">Inspect →</span>
+              </div>
             </div>
           </div>
         </article>`;
@@ -236,6 +239,13 @@
       img.addEventListener('error', () => {
         img.src = fallbackSvgDataUri(img.dataset.fallback);
       }, { once: true });
+    });
+
+    grid.querySelectorAll('.mini-compare-btn').forEach((cbtn) => {
+      cbtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        window.MolecuFlowAI?.openCompareWith(cbtn.dataset.compare);
+      });
     });
 
     grid.querySelectorAll('.mol-card').forEach((card) => {
@@ -286,6 +296,7 @@
       catalog = catalog.filter((x) => (x.molecule?.name || '').toLowerCase() !== lower && (x.molecule?.query || '').toLowerCase() !== query.toLowerCase());
       catalog.unshift(data);
       renderGrid();
+      window.MolecuFlowAI?.onCatalogUpdated();
 
       const engineTag = data.meta?.engine === 'n8n-webhook-live' ? 'n8n Webhook Live' : (data.meta?.engine === 'php-5api-bridge' ? 'PHP 5-API Bridge' : 'Demo Snapshot');
       setBanner(`Loaded ${data.molecule.name} (${data.molecule.formula || 'N/A'}) from ${data.meta?.active_sources_count || 0}/5 international APIs via ${engineTag}${data.meta?.total_latency_ms ? ` in ${data.meta.total_latency_ms} ms` : ''}.`);
@@ -355,6 +366,7 @@
     currentDetail = item;
     activeSourceTab = 'pubchem';
     renderDetailModal();
+    window.MolecuFlowAI?.updateCopilotContext();
     $('#detailModal').hidden = false;
     document.body.style.overflow = 'hidden';
   }
@@ -362,6 +374,8 @@
   function closeDetailModal() {
     $('#detailModal').hidden = true;
     document.body.style.overflow = '';
+    currentDetail = null;
+    window.MolecuFlowAI?.updateCopilotContext();
   }
 
   function renderSourcePanel(item, tabId) {
@@ -525,8 +539,16 @@
             ${m.inchi_key ? `<button class="id-chip" data-copy-text="${escapeHtml(m.inchi_key)}" title="Copy InChIKey">InChIKey: ${escapeHtml(m.inchi_key)} ⧉</button>` : ''}
             ${m.smiles ? `<button class="id-chip" data-copy-text="${escapeHtml(m.smiles)}" title="Copy SMILES">SMILES: ${escapeHtml(m.smiles.slice(0, 34))}${m.smiles.length > 34 ? '…' : ''} ⧉</button>` : ''}
           </div>
+
+          <div class="detail-ai-actions">
+            <button type="button" class="btn btn-primary" id="btnAskAiMolecule">✦ Ask AI Copilot</button>
+            <button type="button" class="btn btn-outline" id="btnCompareMolecule">⇄ Compare</button>
+            <button type="button" class="btn btn-outline" id="btnDatasheetMolecule">▤ Generate B2B Datasheet</button>
+          </div>
         </div>
       </div>
+
+      ${window.MolecuFlowAI ? window.MolecuFlowAI.renderAdmetHtml(window.MolecuFlowAI.computeAdmetLocal(item)) : ''}
 
       <!-- OpenAI Synthesized Intelligence Card -->
       <div class="ai-card">
@@ -628,6 +650,18 @@
     if (copyJsonBtn) {
       copyJsonBtn.addEventListener('click', () => copyText(JSON.stringify(currentDetail, null, 2), 'Full JSON copied!'));
     }
+
+    $('#btnAskAiMolecule')?.addEventListener('click', () => {
+      window.MolecuFlowAI?.openCopilot();
+    });
+    $('#btnCompareMolecule')?.addEventListener('click', () => {
+      closeDetailModal();
+      window.MolecuFlowAI?.openCompareWith(m.query || m.name);
+    });
+    $('#btnDatasheetMolecule')?.addEventListener('click', () => {
+      window.MolecuFlowAI?.openDatasheet(currentDetail);
+    });
+    window.MolecuFlowAI?.hydrateAdmetWithServer(item);
   }
 
   // ==================== Settings Modal ====================
@@ -693,6 +727,7 @@
       if (data && data.synced && Array.isArray(data.molecules) && data.molecules.length) {
         catalog = data.molecules;
         renderGrid();
+        window.MolecuFlowAI?.onCatalogUpdated();
         setSyncMeta({
           synced_at: data.synced_at,
           engine: data.engine,
@@ -756,6 +791,16 @@
   function init() {
     updateEnginePill();
     renderGrid();
+    window.MolecuFlowAI?.init({
+      getCatalog: () => catalog,
+      getSettings: () => settings,
+      switchTab,
+      toast: showToast,
+      formatFormula,
+      fallbackSvg: fallbackSvgDataUri,
+      getActiveMolecule: () => currentDetail,
+      openDetail: openDetailModal
+    });
     loadSyncedCatalog();
 
     // Navigation buttons & jumps
@@ -837,8 +882,12 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        if (!$('#detailModal').hidden) closeDetailModal();
-        if (!$('#settingsModal').hidden) closeSettingsModal();
+        const ds = $('#datasheetModal');
+        const cp = $('#copilotDrawer');
+        if (ds && !ds.hidden) { ds.hidden = true; document.body.style.overflow = ''; }
+        else if (cp && !cp.hidden) cp.hidden = true;
+        else if (!$('#detailModal').hidden) closeDetailModal();
+        else if (!$('#settingsModal').hidden) closeSettingsModal();
       }
     });
   }

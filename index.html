@@ -35,11 +35,16 @@
 
       <nav class="nav-links" aria-label="Main navigation">
         <button class="nav-btn active" data-tab="molecules">Molecules</button>
+        <button class="nav-btn" data-tab="compare">AI Compare</button>
         <button class="nav-btn" data-tab="pipeline">n8n Workflow</button>
         <button class="nav-btn" data-tab="sources">5 Free APIs</button>
       </nav>
 
       <div class="topbar-actions">
+        <button class="copilot-nav-btn" id="btnOpenCopilotTop" title="Open AI Research Copilot">
+          <span>✦</span>
+          <span>AI Copilot</span>
+        </button>
         <button class="engine-pill" id="btnOpenSettings" title="Configure n8n Webhook or Free AI Provider">
           <span class="status-dot" id="engineStatusDot"></span>
           <span id="engineStatusText">PHP 5-API Bridge</span>
@@ -156,10 +161,42 @@
         </div>
 
         <div id="syncMetaBar" class="sync-meta" hidden></div>
+        <div id="smartMatchBar" class="smart-match-bar" hidden></div>
         <div id="statusBanner" class="status-banner" hidden></div>
 
         <div id="moleculeGrid" class="molecule-grid" aria-live="polite"></div>
       </section>
+    </section>
+
+    <!-- ===================== TAB 1.5: AI HEAD-TO-HEAD COMPARATOR ===================== -->
+    <section id="tab-compare" class="tab-panel">
+      <div class="container page-section">
+        <div class="section-heading">
+          <div class="eyebrow">AI Medicinal Chemistry Studio · Zero Paid Keys</div>
+          <h2>Head-to-Head Molecule Comparator</h2>
+          <p class="section-sub">
+            Compare any two molecules side-by-side with Lipinski RO5, Veber oral rules, BOILED-Egg GI &amp; BBB predictions, an interactive 6-axis Radar Chart, and an AI B2B Positioning Verdict.
+          </p>
+        </div>
+
+        <div class="compare-picker-card">
+          <div class="compare-field">
+            <label class="field-label" for="compareSelectA">Molecule A</label>
+            <select id="compareSelectA" class="text-input"></select>
+          </div>
+          <button type="button" class="swap-btn" id="btnSwapCompare" title="Swap Molecule A and B">⇄</button>
+          <div class="compare-field">
+            <label class="field-label" for="compareSelectB">Molecule B</label>
+            <select id="compareSelectB" class="text-input"></select>
+          </div>
+          <button type="button" class="btn btn-primary" id="btnRunCompare">
+            <span class="btn-label">✦ Run AI Compare</span>
+            <span class="btn-spinner" hidden></span>
+          </button>
+        </div>
+
+        <div id="compareStage" class="compare-stage"></div>
+      </div>
     </section>
 
     <!-- ===================== TAB 2: N8N WORKFLOW & SETUP ===================== -->
@@ -220,6 +257,9 @@
             </a>
             <a class="btn btn-outline" href="n8n/workflows/molecule-pipeline-native-openai.json" download="molecule-pipeline-native-openai.json">
               Download Native OpenAI Node Variant
+            </a>
+            <a class="btn btn-outline" href="n8n/workflows/ai-copilot-webhook.json" download="ai-copilot-webhook.json">
+              Download AI Copilot RAG Workflow
             </a>
           </div>
         </div>
@@ -518,10 +558,74 @@ GET http://localhost/n8n-Demo-Work/api/sync.php</code></pre>
     </div>
   </div>
 
+  <!-- ===================== AI B2B DATASHEET MODAL ===================== -->
+  <div id="datasheetModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="datasheetTitle">
+    <div class="modal-dialog modal-xl">
+      <button class="modal-close" id="closeDatasheetModal" aria-label="Close datasheet">✕</button>
+      <div class="datasheet-body">
+        <div class="datasheet-head">
+          <div>
+            <div class="eyebrow">Cafoli-Style B2B Technical Brief</div>
+            <h2 id="datasheetTitle">Molecule Datasheet</h2>
+            <small id="datasheetProvider" class="muted-text"></small>
+          </div>
+          <div class="datasheet-actions">
+            <button type="button" class="btn btn-outline" id="btnCopyDatasheet">Copy Markdown</button>
+            <button type="button" class="btn btn-outline" id="btnDownloadDatasheet">Download .md</button>
+            <button type="button" class="btn btn-primary" id="btnPrintDatasheet">Print / PDF</button>
+          </div>
+        </div>
+        <div id="datasheetContent" class="datasheet-rendered"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== FLOATING AI RESEARCH COPILOT ===================== -->
+  <button type="button" class="copilot-fab" id="copilotFab" aria-label="Open AI Research Copilot" title="Ask MolecuFlow AI Copilot">
+    <span class="fab-spark">✦</span>
+    <span class="fab-label">Ask AI</span>
+  </button>
+
+  <aside id="copilotDrawer" class="copilot-drawer" hidden aria-label="MolecuFlow AI Research Copilot">
+    <div class="copilot-head">
+      <div>
+        <div class="copilot-title-row">
+          <span class="ai-sparkle">✦</span>
+          <strong>AI Research Copilot</strong>
+        </div>
+        <small id="copilotContextPill">Grounded in 5-API Molecule Catalog</small>
+      </div>
+      <div class="copilot-head-btns">
+        <button type="button" class="icon-btn" id="btnClearCopilot" title="Clear chat">↺</button>
+        <button type="button" class="icon-btn" id="btnCloseCopilot" aria-label="Close AI Copilot">✕</button>
+      </div>
+    </div>
+
+    <div class="copilot-messages" id="copilotMessages" aria-live="polite"></div>
+
+    <div class="copilot-prompts" id="copilotPrompts">
+      <button type="button" class="prompt-chip" data-prompt="Compare Aspirin vs Ibuprofen">Compare Aspirin vs Ibuprofen</button>
+      <button type="button" class="prompt-chip" data-prompt="Which molecules pass Lipinski & Veber rules?">Lipinski &amp; Veber winners</button>
+      <button type="button" class="prompt-chip" data-prompt="Metformin simple Hinglish mein samjhao">Metformin in Hinglish</button>
+      <button type="button" class="prompt-chip" data-prompt="Which molecules have the lowest MW?">Lowest MW molecules</button>
+    </div>
+
+    <form id="copilotForm" class="copilot-form" autocomplete="off">
+      <input
+        type="text"
+        id="copilotInput"
+        placeholder="Ask in English or Hinglish (e.g., safety, ADMET, compare)..."
+        aria-label="Ask AI Copilot"
+      />
+      <button type="submit" class="btn btn-primary copilot-send" id="copilotSendBtn">Send</button>
+    </form>
+  </aside>
+
   <!-- Toast notification -->
   <div id="toast" class="toast" hidden></div>
 
   <script src="assets/js/demo-data.js"></script>
+  <script src="assets/js/ai-studio.js"></script>
   <script src="assets/js/app.js"></script>
 </body>
 </html>
